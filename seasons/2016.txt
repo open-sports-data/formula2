@@ -7,70 +7,70 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2016-05-13 TBD | Practice
 2016-05-13 TBD | Qualifying
 2016-05-14 TBD | Feature Race | Winner: Norman Nato | Team: Racing Engineering
-2016-05-15 TBD | Sprint Race
+2016-05-15 TBD | Sprint
 
 Round 2 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2016-05-26 TBD | Practice
 2016-05-27 TBD | Qualifying
 2016-05-27 TBD | Feature Race | Winner: Artem Markelov | Team: Russian Time
-2016-05-28 TBD | Sprint Race
+2016-05-28 TBD | Sprint
 
 Round 3 | European Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: European Grand Prix
 2016-06-17 TBD | Practice
 2016-06-17 TBD | Qualifying
 2016-06-18 TBD | Feature Race | Winner: Antonio Giovinazzi | Team: Prema Powerteam
-2016-06-19 TBD | Sprint Race
+2016-06-19 TBD | Sprint
 
 Round 4 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
 2016-07-01 TBD | Practice
 2016-07-01 TBD | Qualifying
 2016-07-02 TBD | Feature Race | Winner: Mitch Evans | Team: Campos Racing
-2016-07-03 TBD | Sprint Race
+2016-07-03 TBD | Sprint
 
 Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2016-07-08 TBD | Practice
 2016-07-08 TBD | Qualifying
 2016-07-09 TBD | Feature Race | Winner: Pierre Gasly | Team: Prema Powerteam
-2016-07-10 TBD | Sprint Race
+2016-07-10 TBD | Sprint
 
 Round 6 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2016-07-22 TBD | Practice
 2016-07-22 TBD | Qualifying
 2016-07-23 TBD | Feature Race | Winner: Pierre Gasly | Team: Prema Powerteam
-2016-07-24 TBD | Sprint Race
+2016-07-24 TBD | Sprint
 
 Round 7 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: yes | Country: DE | Official: German Grand Prix
 2016-07-29 TBD | Practice
 2016-07-29 TBD | Qualifying
 2016-07-30 TBD | Feature Race | Winner: Sergey Sirotkin | Team: ART Grand Prix
-2016-07-31 TBD | Sprint Race
+2016-07-31 TBD | Sprint
 
 Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2016-08-26 TBD | Practice
 2016-08-26 TBD | Qualifying
 2016-08-27 TBD | Feature Race | Winner: Pierre Gasly | Team: Prema Powerteam
-2016-08-28 TBD | Sprint Race
+2016-08-28 TBD | Sprint
 
 Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2016-09-02 TBD | Practice
 2016-09-02 TBD | Qualifying
 2016-09-03 TBD | Feature Race | Winner: Antonio Giovinazzi | Team: Prema Powerteam
-2016-09-04 TBD | Sprint Race
+2016-09-04 TBD | Sprint
 
 Round 10 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Sprint: yes | Country: MY | Official: Malaysian Grand Prix
 2016-09-30 TBD | Practice
 2016-09-30 TBD | Qualifying
 2016-10-01 TBD | Feature Race | Winner: Antonio Giovinazzi | Team: Prema Powerteam
-2016-10-02 TBD | Sprint Race
+2016-10-02 TBD | Sprint
 
 Round 11 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2016-11-25 TBD | Practice
 2016-11-25 TBD | Qualifying
 2016-11-26 TBD | Feature Race | Winner: Pierre Gasly | Team: Prema Powerteam
-2016-11-27 TBD | Sprint Race
+2016-11-27 TBD | Sprint

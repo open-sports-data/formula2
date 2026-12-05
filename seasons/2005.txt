@@ -7,19 +7,19 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: yes | Country: IT | Official: San Marino Grand Prix
 2005-04-22 TBD | Practice
 2005-04-22 TBD | Qualifying
 2005-04-23 TBD | Feature Race | Winner: Heikki Kovalainen | Team: Arden International
-2005-04-24 TBD | Sprint Race
+2005-04-24 TBD | Sprint
 
 Round 2 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2005-05-06 TBD | Practice
 2005-05-06 TBD | Qualifying
 2005-05-07 TBD | Feature Race | Winner: Gianmaria Bruni | Team: Coloni Motorsport
-2005-05-08 TBD | Sprint Race
+2005-05-08 TBD | Sprint
 
 Round 3 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: no | Country: MC | Official: Monaco Grand Prix
 2005-05-19 TBD | Practice
@@ -30,52 +30,52 @@ Round 4 | European Grand Prix | Nürburgring | Nürburg | Sprint: yes | Country:
 2005-05-27 TBD | Practice
 2005-05-27 TBD | Qualifying
 2005-05-28 TBD | Feature Race | Winner: Heikki Kovalainen | Team: Arden International
-2005-05-29 TBD | Sprint Race
+2005-05-29 TBD | Sprint
 
 Round 5 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: yes | Country: FR | Official: French Grand Prix
 2005-07-01 TBD | Practice
 2005-07-01 TBD | Qualifying
 2005-07-02 TBD | Feature Race | Winner: Heikki Kovalainen | Team: Arden International
-2005-07-03 TBD | Sprint Race
+2005-07-03 TBD | Sprint
 
 Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2005-07-08 TBD | Practice
 2005-07-08 TBD | Qualifying
 2005-07-09 TBD | Feature Race | Winner: Nico Rosberg | Team: ART Grand Prix
-2005-07-10 TBD | Sprint Race
+2005-07-10 TBD | Sprint
 
 Round 7 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: yes | Country: DE | Official: German Grand Prix
 2005-07-22 TBD | Practice
 2005-07-22 TBD | Qualifying
 2005-07-23 TBD | Feature Race | Winner: Nico Rosberg | Team: ART Grand Prix
-2005-07-24 TBD | Sprint Race
+2005-07-24 TBD | Sprint
 
 Round 8 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2005-07-29 TBD | Practice
 2005-07-29 TBD | Qualifying
 2005-07-30 TBD | Feature Race | Winner: Neel Jani | Team: Racing Engineering
-2005-07-31 TBD | Sprint Race
+2005-07-31 TBD | Sprint
 
 Round 9 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: yes | Country: TR | Official: Turkish Grand Prix
 2005-08-19 TBD | Practice
 2005-08-19 TBD | Qualifying
 2005-08-20 TBD | Feature Race | Winner: Alexandre Prémat | Team: ART Grand Prix
-2005-08-21 TBD | Sprint Race
+2005-08-21 TBD | Sprint
 
 Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2005-09-02 TBD | Practice
 2005-09-02 TBD | Qualifying
 2005-09-03 TBD | Feature Race | Winner: Heikki Kovalainen | Team: Arden International
-2005-09-04 TBD | Sprint Race
+2005-09-04 TBD | Sprint
 
 Round 11 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2005-09-09 TBD | Practice
 2005-09-09 TBD | Qualifying
 2005-09-10 TBD | Feature Race | Winner: Nelson Piquet Jr. | Team: Piquet GP
-2005-09-11 TBD | Sprint Race
+2005-09-11 TBD | Sprint
 
 Round 12 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2005-09-28 TBD | Practice
 2005-09-28 TBD | Qualifying
 2005-09-29 TBD | Feature Race | Winner: Nico Rosberg | Team: ART Grand Prix
-2005-09-30 TBD | Sprint Race
+2005-09-30 TBD | Sprint

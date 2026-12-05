@@ -7,56 +7,56 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
-# Note: Spa-Francorchamps (round 9): the Feature race was abandoned after 2 laps following the fatal accident of Anthoine Hubert, and the Sprint race was cancelled. No race event is listed for this round.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
+# Note: Spa-Francorchamps (round 9): the Feature race was abandoned after 2 laps following the fatal accident of Anthoine Hubert, and the Sprint was cancelled. No race event is listed for this round.
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2019-03-29 TBD | Practice
 2019-03-29 TBD | Qualifying
 2019-03-30 TBD | Feature Race | Winner: Nicholas Latifi | Team: DAMS
-2019-03-31 TBD | Sprint Race
+2019-03-31 TBD | Sprint
 
 Round 2 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
 2019-04-26 TBD | Practice
 2019-04-26 TBD | Qualifying
 2019-04-27 TBD | Feature Race | Winner: Jack Aitken | Team: Campos Racing
-2019-04-28 TBD | Sprint Race
+2019-04-28 TBD | Sprint
 
 Round 3 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2019-05-10 TBD | Practice
 2019-05-10 TBD | Qualifying
 2019-05-11 TBD | Feature Race | Winner: Nicholas Latifi | Team: DAMS
-2019-05-12 TBD | Sprint Race
+2019-05-12 TBD | Sprint
 
 Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2019-05-23 TBD | Practice
 2019-05-24 TBD | Qualifying
 2019-05-25 TBD | Feature Race | Winner: Nyck de Vries | Team: ART Grand Prix
-2019-05-26 TBD | Sprint Race
+2019-05-26 TBD | Sprint
 
 Round 5 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: yes | Country: FR | Official: French Grand Prix
 2019-06-21 TBD | Practice
 2019-06-21 TBD | Qualifying
 2019-06-22 TBD | Feature Race | Winner: Nyck de Vries | Team: ART Grand Prix
-2019-06-23 TBD | Sprint Race
+2019-06-23 TBD | Sprint
 
 Round 6 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
 2019-06-28 TBD | Practice
 2019-06-28 TBD | Qualifying
 2019-06-29 TBD | Feature Race | Winner: Nobuharu Matsushita | Team: Carlin Motorsport
-2019-06-30 TBD | Sprint Race
+2019-06-30 TBD | Sprint
 
 Round 7 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2019-07-12 TBD | Practice
 2019-07-12 TBD | Qualifying
 2019-07-13 TBD | Feature Race | Winner: Luca Ghiotto | Team: Virtuosi Racing
-2019-07-14 TBD | Sprint Race
+2019-07-14 TBD | Sprint
 
 Round 8 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2019-08-02 TBD | Practice
 2019-08-02 TBD | Qualifying
 2019-08-03 TBD | Feature Race | Winner: Nicholas Latifi | Team: DAMS
-2019-08-04 TBD | Sprint Race
+2019-08-04 TBD | Sprint
 
 Round 9 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2019-08-30 TBD | Practice
@@ -66,16 +66,16 @@ Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: y
 2019-09-06 TBD | Practice
 2019-09-06 TBD | Qualifying
 2019-09-07 TBD | Feature Race | Winner: Nobuharu Matsushita | Team: Carlin Motorsport
-2019-09-08 TBD | Sprint Race
+2019-09-08 TBD | Sprint
 
 Round 11 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
 2019-09-27 TBD | Practice
 2019-09-27 TBD | Qualifying
 2019-09-28 TBD | Feature Race | Winner: Nyck de Vries | Team: ART Grand Prix
-2019-09-29 TBD | Sprint Race
+2019-09-29 TBD | Sprint
 
 Round 12 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2019-11-29 TBD | Practice
 2019-11-29 TBD | Qualifying
 2019-11-30 TBD | Feature Race | Winner: Sérgio Sette Câmara | Team: DAMS
-2019-12-01 TBD | Sprint Race
+2019-12-01 TBD | Sprint

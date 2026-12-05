@@ -7,19 +7,19 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2007-04-13 TBD | Practice
 2007-04-13 TBD | Qualifying
 2007-04-14 13:00 UTC | Feature Race | Winner: Luca Filippi | Team: Super Nova Racing
-2007-04-15 07:30 UTC | Sprint Race
+2007-04-15 07:30 UTC | Sprint
 
 Round 2 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2007-05-11 TBD | Practice
 2007-05-11 TBD | Qualifying
 2007-05-12 14:00 UTC | Feature Race | Winner: Bruno Senna | Team: Arden International
-2007-05-13 08:00 UTC | Sprint Race
+2007-05-13 08:00 UTC | Sprint
 
 Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Monaco Grand Prix
 2007-05-24 TBD | Practice
@@ -30,46 +30,46 @@ Round 4 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Spri
 2007-06-29 TBD | Practice
 2007-06-29 TBD | Qualifying
 2007-06-30 14:00 UTC | Feature Race | Winner: Giorgio Pantano | Team: Campos Racing
-2007-07-01 08:00 UTC | Sprint Race
+2007-07-01 08:00 UTC | Sprint
 
 Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2007-07-06 TBD | Practice
 2007-07-06 TBD | Qualifying
 2007-07-07 14:00 UTC | Feature Race | Winner: Andreas Zuber | Team: iSport International
-2007-07-08 08:00 UTC | Sprint Race
+2007-07-08 08:00 UTC | Sprint
 
 Round 6 | European Grand Prix | Nürburgring | Nürburg | Sprint: yes | Country: DE | Official: European Grand Prix
 2007-07-20 TBD | Practice
 2007-07-20 TBD | Qualifying
 2007-07-21 14:00 UTC | Feature Race | Winner: Timo Glock | Team: iSport International
-2007-07-22 08:00 UTC | Sprint Race
+2007-07-22 08:00 UTC | Sprint
 
 Round 7 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2007-08-03 TBD | Practice
 2007-08-03 TBD | Qualifying
 2007-08-04 14:00 UTC | Feature Race | Winner: Adam Carroll | Team: Fisichella Motor Sport
-2007-08-05 08:00 UTC | Sprint Race
+2007-08-05 08:00 UTC | Sprint
 
 Round 8 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: yes | Country: TR | Official: Turkish Grand Prix
 2007-08-24 TBD | Practice
 2007-08-24 TBD | Qualifying
 2007-08-25 13:00 UTC | Feature Race | Winner: Lucas di Grassi | Team: ART Grand Prix
-2007-08-26 08:00 UTC | Sprint Race
+2007-08-26 08:00 UTC | Sprint
 
 Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2007-09-07 TBD | Practice
 2007-09-07 TBD | Qualifying
 2007-09-08 14:00 UTC | Feature Race | Winner: Giorgio Pantano | Team: Campos Racing
-2007-09-09 08:00 UTC | Sprint Race
+2007-09-09 08:00 UTC | Sprint
 
 Round 10 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2007-09-14 TBD | Practice
 2007-09-14 TBD | Qualifying
 2007-09-15 14:00 UTC | Feature Race | Winner: Nicolas Lapierre | Team: DAMS
-2007-09-16 08:00 UTC | Sprint Race
+2007-09-16 08:00 UTC | Sprint
 
 Round 11 | Valencia Grand Prix | Circuit Ricardo Tormo | Valencia | Sprint: yes | Country: ES | Official: Valencia Grand Prix
 2007-09-28 TBD | Practice
 2007-09-28 TBD | Qualifying
 2007-09-29 14:00 UTC | Feature Race | Winner: Vitaly Petrov | Team: Campos Racing
-2007-09-30 10:00 UTC | Sprint Race
+2007-09-30 10:00 UTC | Sprint

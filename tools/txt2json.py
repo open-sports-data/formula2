@@ -32,8 +32,8 @@ import sys
 DISPLAY_TO_KIND = {
     "Practice": "P", "Qualifying": "Q",
     "Qualifying 1": "Q1", "Qualifying 2": "Q2",
-    "Sprint Race": "SPRINT", "Sprint Race 1": "SPRINT1",
-    "Sprint Race 2": "SPRINT2", "Feature Race": "RACE",
+    "Sprint": "SPRINT", "Sprint 1": "SPRINT1",
+    "Sprint 2": "SPRINT2", "Feature Race": "RACE",
     "Feature Race 1": "FEATURE1", "Feature Race 2": "FEATURE2",
 }
 

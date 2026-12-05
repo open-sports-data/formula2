@@ -7,60 +7,60 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
-# Note: 2021 used a three-race format: two Sprint races (Saturday) and one Feature race (Sunday). Monaco ran Sprint Race 1 on Friday, Sprint Race 2 and the Feature race on Saturday; Sochi Sprint Race 2 was cancelled.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
+# Note: 2021 used a three-race format: two Sprints (Saturday) and one Feature race (Sunday). Monaco ran Sprint 1 on Friday, Sprint 2 and the Feature race on Saturday; Sochi Sprint 2 was cancelled.
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2021-03-26 TBD | Practice
 2021-03-26 TBD | Qualifying
-2021-03-27 TBD | Sprint Race 1
-2021-03-27 TBD | Sprint Race 2
+2021-03-27 TBD | Sprint 1
+2021-03-27 TBD | Sprint 2
 2021-03-28 TBD | Feature Race | Winner: Zhou Guanyu | Team: Virtuosi Racing
 
 Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2021-05-20 TBD | Practice
 2021-05-21 TBD | Qualifying
-2021-05-21 TBD | Sprint Race 1
-2021-05-22 TBD | Sprint Race 2
+2021-05-21 TBD | Sprint 1
+2021-05-22 TBD | Sprint 2
 2021-05-22 TBD | Feature Race | Winner: Théo Pourchaire | Team: ART Grand Prix
 
 Round 3 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
 2021-06-04 TBD | Practice
 2021-06-04 TBD | Qualifying
-2021-06-05 TBD | Sprint Race 1
-2021-06-05 TBD | Sprint Race 2
+2021-06-05 TBD | Sprint 1
+2021-06-05 TBD | Sprint 2
 2021-06-06 TBD | Feature Race | Winner: Jüri Vips | Team: Hitech Grand Prix
 
 Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2021-07-16 TBD | Practice
 2021-07-16 TBD | Qualifying
-2021-07-17 TBD | Sprint Race 1
-2021-07-17 TBD | Sprint Race 2
+2021-07-17 TBD | Sprint 1
+2021-07-17 TBD | Sprint 2
 2021-07-18 TBD | Feature Race | Winner: Zhou Guanyu | Team: Virtuosi Racing
 
 Round 5 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2021-09-10 TBD | Practice
 2021-09-10 TBD | Qualifying
-2021-09-11 TBD | Sprint Race 1
-2021-09-11 TBD | Sprint Race 2
+2021-09-11 TBD | Sprint 1
+2021-09-11 TBD | Sprint 2
 2021-09-12 TBD | Feature Race | Winner: Oscar Piastri | Team: Prema Racing
 
 Round 6 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
 2021-09-24 TBD | Practice
 2021-09-24 TBD | Qualifying
-2021-09-25 TBD | Sprint Race 1
+2021-09-25 TBD | Sprint 1
 2021-09-26 TBD | Feature Race | Winner: Oscar Piastri | Team: Prema Racing
 
 Round 7 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: yes | Country: SA | Official: Saudi Arabian Grand Prix
 2021-12-03 TBD | Practice
 2021-12-03 TBD | Qualifying
-2021-12-04 TBD | Sprint Race 1
-2021-12-04 TBD | Sprint Race 2
+2021-12-04 TBD | Sprint 1
+2021-12-04 TBD | Sprint 2
 2021-12-05 TBD | Feature Race | Winner: Oscar Piastri | Team: Prema Racing
 
 Round 8 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2021-12-10 TBD | Practice
 2021-12-10 TBD | Qualifying
-2021-12-11 TBD | Sprint Race 1
-2021-12-11 TBD | Sprint Race 2
+2021-12-11 TBD | Sprint 1
+2021-12-11 TBD | Sprint 2
 2021-12-12 TBD | Feature Race | Winner: Oscar Piastri | Team: Prema Racing

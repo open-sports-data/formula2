@@ -7,58 +7,58 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: yes | Country: TR | Official: Turkish Grand Prix
 2011-05-06 TBD | Practice
 2011-05-06 TBD | Qualifying
 2011-05-07 12:40 UTC | Feature Race | Winner: Romain Grosjean | Team: DAMS
-2011-05-08 08:35 UTC | Sprint Race
+2011-05-08 08:35 UTC | Sprint
 
 Round 2 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2011-05-20 TBD | Practice
 2011-05-20 TBD | Qualifying
 2011-05-21 13:40 UTC | Feature Race | Winner: Charles Pic | Team: Addax Team
-2011-05-22 08:35 UTC | Sprint Race
+2011-05-22 08:35 UTC | Sprint
 
 Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2011-05-26 TBD | Practice
 2011-05-27 TBD | Qualifying
 2011-05-27 09:15 UTC | Feature Race | Winner: Davide Valsecchi | Team: Team AirAsia
-2011-05-28 14:30 UTC | Sprint Race
+2011-05-28 14:30 UTC | Sprint
 
 Round 4 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: yes | Country: ES | Official: European Grand Prix
 2011-06-24 TBD | Practice
 2011-06-24 TBD | Qualifying
 2011-06-25 13:40 UTC | Feature Race | Winner: Romain Grosjean | Team: DAMS
-2011-06-26 08:35 UTC | Sprint Race
+2011-06-26 08:35 UTC | Sprint
 
 Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2011-07-08 TBD | Practice
 2011-07-08 TBD | Qualifying
 2011-07-09 13:40 UTC | Feature Race | Winner: Jules Bianchi | Team: Lotus Cars
-2011-07-10 08:30 UTC | Sprint Race
+2011-07-10 08:30 UTC | Sprint
 
 Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: yes | Country: DE | Official: German Grand Prix
 2011-07-22 TBD | Practice
 2011-07-22 TBD | Qualifying
 2011-07-23 13:40 UTC | Feature Race | Winner: Luca Filippi | Team: Scuderia Coloni
-2011-07-24 08:30 UTC | Sprint Race
+2011-07-24 08:30 UTC | Sprint
 
 Round 7 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2011-07-29 TBD | Practice
 2011-07-29 TBD | Qualifying
 2011-07-30 13:40 UTC | Feature Race | Winner: Romain Grosjean | Team: DAMS
-2011-07-31 08:30 UTC | Sprint Race
+2011-07-31 08:30 UTC | Sprint
 
 Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2011-08-26 TBD | Practice
 2011-08-26 TBD | Qualifying
 2011-08-27 13:40 UTC | Feature Race | Winner: Christian Vietoris | Team: Racing Engineering
-2011-08-28 08:30 UTC | Sprint Race
+2011-08-28 08:30 UTC | Sprint
 
 Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2011-09-09 TBD | Practice
 2011-09-09 TBD | Qualifying
 2011-09-10 13:40 UTC | Feature Race | Winner: Fabio Leimer | Team: Racing Engineering
-2011-09-11 08:30 UTC | Sprint Race
+2011-09-11 08:30 UTC | Sprint

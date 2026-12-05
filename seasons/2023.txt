@@ -7,82 +7,82 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2023-03-03 TBD | Practice
 2023-03-03 TBD | Qualifying
-2023-03-04 TBD | Sprint Race
+2023-03-04 TBD | Sprint
 2023-03-05 TBD | Feature Race | Winner: Théo Pourchaire | Team: ART Grand Prix
 
 Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: yes | Country: SA | Official: Saudi Arabian Grand Prix
 2023-03-17 TBD | Practice
 2023-03-17 TBD | Qualifying
-2023-03-18 TBD | Sprint Race
+2023-03-18 TBD | Sprint
 2023-03-19 TBD | Feature Race | Winner: Frederik Vesti | Team: Prema Racing
 
 Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
 2023-03-31 TBD | Practice
 2023-03-31 TBD | Qualifying
-2023-04-01 TBD | Sprint Race
+2023-04-01 TBD | Sprint
 2023-04-02 TBD | Feature Race | Winner: Ayumu Iwasa | Team: DAMS
 
 Round 4 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
 2023-04-28 TBD | Practice
 2023-04-28 TBD | Qualifying
-2023-04-29 TBD | Sprint Race
+2023-04-29 TBD | Sprint
 2023-04-30 TBD | Feature Race | Winner: Oliver Bearman | Team: Prema Racing
 
 Round 5 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2023-05-25 TBD | Practice
 2023-05-26 TBD | Qualifying
-2023-05-27 TBD | Sprint Race
+2023-05-27 TBD | Sprint
 2023-05-28 TBD | Feature Race | Winner: Frederik Vesti | Team: Prema Racing
 
 Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2023-06-02 TBD | Practice
 2023-06-02 TBD | Qualifying
-2023-06-03 TBD | Sprint Race
+2023-06-03 TBD | Sprint
 2023-06-04 TBD | Feature Race | Winner: Oliver Bearman | Team: Prema Racing
 
 Round 7 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
 2023-06-30 TBD | Practice
 2023-06-30 TBD | Qualifying
-2023-07-01 TBD | Sprint Race
+2023-07-01 TBD | Sprint
 2023-07-02 TBD | Feature Race | Winner: Richard Verschoor | Team: Van Amersfoort Racing
 
 Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2023-07-07 TBD | Practice
 2023-07-07 TBD | Qualifying
-2023-07-08 TBD | Sprint Race
+2023-07-08 TBD | Sprint
 2023-07-09 TBD | Feature Race | Winner: Victor Martins | Team: ART Grand Prix
 
 Round 9 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2023-07-21 TBD | Practice
 2023-07-21 TBD | Qualifying
-2023-07-22 TBD | Sprint Race
+2023-07-22 TBD | Sprint
 2023-07-23 TBD | Feature Race | Winner: Jack Doohan | Team: Virtuosi Racing
 
 Round 10 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2023-07-28 TBD | Practice
 2023-07-28 TBD | Qualifying
-2023-07-29 TBD | Sprint Race
+2023-07-29 TBD | Sprint
 2023-07-30 TBD | Feature Race | Winner: Jack Doohan | Team: Virtuosi Racing
 
 Round 11 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: yes | Country: NL | Official: Dutch Grand Prix
 2023-08-25 TBD | Practice
 2023-08-25 TBD | Qualifying
-2023-08-26 TBD | Sprint Race
+2023-08-26 TBD | Sprint
 2023-08-27 TBD | Feature Race | Winner: Clément Novalak | Team: Trident Racing
 
 Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2023-09-01 TBD | Practice
 2023-09-01 TBD | Qualifying
-2023-09-02 TBD | Sprint Race
+2023-09-02 TBD | Sprint
 2023-09-03 TBD | Feature Race | Winner: Oliver Bearman | Team: Prema Racing
 
 Round 13 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2023-11-24 TBD | Practice
 2023-11-24 TBD | Qualifying
-2023-11-25 TBD | Sprint Race
+2023-11-25 TBD | Sprint
 2023-11-26 TBD | Feature Race | Winner: Jack Doohan | Team: Virtuosi Racing

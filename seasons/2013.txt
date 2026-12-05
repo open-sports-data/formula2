@@ -7,70 +7,70 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Sprint: yes | Country: MY | Official: Malaysian Grand Prix
 2013-03-22 TBD | Practice
 2013-03-22 TBD | Qualifying
 2013-03-23 TBD | Feature Race | Winner: Fabio Leimer | Team: Racing Engineering
-2013-03-24 TBD | Sprint Race
+2013-03-24 TBD | Sprint
 
 Round 2 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2013-04-19 TBD | Practice
 2013-04-19 TBD | Qualifying
 2013-04-20 TBD | Feature Race | Winner: Fabio Leimer | Team: Racing Engineering
-2013-04-21 TBD | Sprint Race
+2013-04-21 TBD | Sprint
 
 Round 3 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2013-05-10 TBD | Practice
 2013-05-10 TBD | Qualifying
 2013-05-11 TBD | Feature Race | Winner: Robin Frijns | Team: Hilmer Motorsport
-2013-05-12 TBD | Sprint Race
+2013-05-12 TBD | Sprint
 
 Round 4 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2013-05-23 TBD | Practice
 2013-05-24 TBD | Qualifying
 2013-05-24 TBD | Feature Race | Winner: Sam Bird | Team: Russian Time
-2013-05-25 TBD | Sprint Race
+2013-05-25 TBD | Sprint
 
 Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2013-06-28 TBD | Practice
 2013-06-28 TBD | Qualifying
 2013-06-29 TBD | Feature Race | Winner: Sam Bird | Team: Russian Time
-2013-06-30 TBD | Sprint Race
+2013-06-30 TBD | Sprint
 
 Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: yes | Country: DE | Official: German Grand Prix
 2013-07-05 TBD | Practice
 2013-07-05 TBD | Qualifying
 2013-07-06 TBD | Feature Race | Winner: Marcus Ericsson | Team: DAMS
-2013-07-07 TBD | Sprint Race
+2013-07-07 TBD | Sprint
 
 Round 7 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2013-07-26 TBD | Practice
 2013-07-26 TBD | Qualifying
 2013-07-27 TBD | Feature Race | Winner: Jolyon Palmer | Team: Carlin Motorsport
-2013-07-28 TBD | Sprint Race
+2013-07-28 TBD | Sprint
 
 Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2013-08-23 TBD | Practice
 2013-08-23 TBD | Qualifying
 2013-08-24 TBD | Feature Race | Winner: Sam Bird | Team: Russian Time
-2013-08-25 TBD | Sprint Race
+2013-08-25 TBD | Sprint
 
 Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2013-09-06 TBD | Practice
 2013-09-06 TBD | Qualifying
 2013-09-07 TBD | Feature Race | Winner: Fabio Leimer | Team: Racing Engineering
-2013-09-08 TBD | Sprint Race
+2013-09-08 TBD | Sprint
 
 Round 10 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: yes | Country: SG | Official: Singapore Grand Prix
 2013-09-20 TBD | Practice
 2013-09-20 TBD | Qualifying
 2013-09-21 TBD | Feature Race | Winner: Jolyon Palmer | Team: Carlin Motorsport
-2013-09-22 TBD | Sprint Race
+2013-09-22 TBD | Sprint
 
 Round 11 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2013-11-01 TBD | Practice
 2013-11-01 TBD | Qualifying
 2013-11-02 TBD | Feature Race | Winner: Alexander Rossi | Team: Caterham Racing
-2013-11-03 TBD | Sprint Race
+2013-11-03 TBD | Sprint

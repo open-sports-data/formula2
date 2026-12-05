@@ -7,70 +7,70 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2017-04-14 TBD | Practice
 2017-04-14 TBD | Qualifying
 2017-04-15 TBD | Feature Race | Winner: Artem Markelov | Team: Russian Time
-2017-04-16 TBD | Sprint Race
+2017-04-16 TBD | Sprint
 
 Round 2 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2017-05-12 TBD | Practice
 2017-05-12 TBD | Qualifying
 2017-05-13 TBD | Feature Race | Winner: Charles Leclerc | Team: Prema Powerteam
-2017-05-14 TBD | Sprint Race
+2017-05-14 TBD | Sprint
 
 Round 3 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2017-05-25 TBD | Practice
 2017-05-26 TBD | Qualifying
 2017-05-26 TBD | Feature Race | Winner: Oliver Rowland | Team: DAMS
-2017-05-27 TBD | Sprint Race
+2017-05-27 TBD | Sprint
 
 Round 4 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
 2017-06-23 TBD | Practice
 2017-06-23 TBD | Qualifying
 2017-06-24 TBD | Feature Race | Winner: Charles Leclerc | Team: Prema Powerteam
-2017-06-25 TBD | Sprint Race
+2017-06-25 TBD | Sprint
 
 Round 5 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
 2017-07-07 TBD | Practice
 2017-07-07 TBD | Qualifying
 2017-07-08 TBD | Feature Race | Winner: Charles Leclerc | Team: Prema Powerteam
-2017-07-09 TBD | Sprint Race
+2017-07-09 TBD | Sprint
 
 Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2017-07-14 TBD | Practice
 2017-07-14 TBD | Qualifying
 2017-07-15 TBD | Feature Race | Winner: Charles Leclerc | Team: Prema Powerteam
-2017-07-16 TBD | Sprint Race
+2017-07-16 TBD | Sprint
 
 Round 7 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2017-07-28 TBD | Practice
 2017-07-28 TBD | Qualifying
 2017-07-29 TBD | Feature Race | Winner: Oliver Rowland | Team: DAMS
-2017-07-30 TBD | Sprint Race
+2017-07-30 TBD | Sprint
 
 Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2017-08-25 TBD | Practice
 2017-08-25 TBD | Qualifying
 2017-08-26 TBD | Feature Race | Winner: Artem Markelov | Team: Russian Time
-2017-08-27 TBD | Sprint Race
+2017-08-27 TBD | Sprint
 
 Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2017-09-01 TBD | Practice
 2017-09-01 TBD | Qualifying
 2017-09-02 TBD | Feature Race | Winner: Antonio Fuoco | Team: Prema Powerteam
-2017-09-03 TBD | Sprint Race
+2017-09-03 TBD | Sprint
 
 Round 10 | Jerez Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: yes | Country: ES | Official: Jerez Grand Prix
 2017-10-06 TBD | Practice
 2017-10-06 TBD | Qualifying
 2017-10-07 TBD | Feature Race | Winner: Charles Leclerc | Team: Prema Powerteam
-2017-10-08 TBD | Sprint Race
+2017-10-08 TBD | Sprint
 
 Round 11 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2017-11-24 TBD | Practice
 2017-11-24 TBD | Qualifying
 2017-11-25 TBD | Feature Race | Winner: Artem Markelov | Team: Russian Time
-2017-11-26 TBD | Sprint Race
+2017-11-26 TBD | Sprint

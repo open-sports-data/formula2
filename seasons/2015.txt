@@ -7,70 +7,70 @@
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
-# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2015-04-17 TBD | Practice
 2015-04-17 TBD | Qualifying
 2015-04-18 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
-2015-04-19 TBD | Sprint Race
+2015-04-19 TBD | Sprint
 
 Round 2 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2015-05-08 TBD | Practice
 2015-05-08 TBD | Qualifying
 2015-05-09 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
-2015-05-10 TBD | Sprint Race
+2015-05-10 TBD | Sprint
 
 Round 3 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2015-05-21 TBD | Practice
 2015-05-22 TBD | Qualifying
 2015-05-22 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
-2015-05-23 TBD | Sprint Race
+2015-05-23 TBD | Sprint
 
 Round 4 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
 2015-06-19 TBD | Practice
 2015-06-19 TBD | Qualifying
 2015-06-20 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
-2015-06-21 TBD | Sprint Race
+2015-06-21 TBD | Sprint
 
 Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2015-07-03 TBD | Practice
 2015-07-03 TBD | Qualifying
 2015-07-04 TBD | Feature Race | Winner: Sergey Sirotkin | Team: Rapax Team
-2015-07-05 TBD | Sprint Race
+2015-07-05 TBD | Sprint
 
 Round 6 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2015-07-24 TBD | Practice
 2015-07-24 TBD | Qualifying
 2015-07-25 TBD | Feature Race | Winner: Alex Lynn | Team: DAMS
-2015-07-26 TBD | Sprint Race
+2015-07-26 TBD | Sprint
 
 Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2015-08-21 TBD | Practice
 2015-08-21 TBD | Qualifying
 2015-08-22 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
-2015-08-23 TBD | Sprint Race
+2015-08-23 TBD | Sprint
 
 Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2015-09-04 TBD | Practice
 2015-09-04 TBD | Qualifying
 2015-09-05 TBD | Feature Race | Winner: Alexander Rossi | Team: Racing Engineering
-2015-09-06 TBD | Sprint Race
+2015-09-06 TBD | Sprint
 
 Round 9 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
 2015-10-09 TBD | Practice
 2015-10-09 TBD | Qualifying
 2015-10-10 TBD | Feature Race | Winner: Alexander Rossi | Team: Racing Engineering
-2015-10-11 TBD | Sprint Race
+2015-10-11 TBD | Sprint
 
 Round 10 | Bahrain Grand Prix | Bahrain International Circuit | Manama | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2015-11-19 TBD | Practice
 2015-11-19 TBD | Qualifying
 2015-11-20 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
-2015-11-21 TBD | Sprint Race
+2015-11-21 TBD | Sprint
 
 Round 11 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2015-11-27 TBD | Practice
 2015-11-27 TBD | Qualifying
 2015-11-28 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
-2015-11-29 TBD | Sprint Race
+2015-11-29 TBD | Sprint

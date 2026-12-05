@@ -34,14 +34,14 @@ Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: 
         | Country: BH | Official: Bahrain Grand Prix
 2027-03-12 TBD | Practice
 2027-03-12 TBD | Qualifying
-2027-03-13 TBD | Sprint Race
+2027-03-13 TBD | Sprint
 2027-03-14 TBD | Feature Race
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes
         | Country: BH | Official: Bahrain Grand Prix
 2024-02-29 TBD | Practice
 2024-02-29 13:55 UTC | Qualifying
-2024-03-01 14:15 UTC | Sprint Race
+2024-03-01 14:15 UTC | Sprint
 2024-03-02 10:30 UTC | Feature Race | Winner: Zane Maloney | Team: Rodin Motorsport
 
 Round 1 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: yes
@@ -49,7 +49,7 @@ Round 1 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint
 2005-04-22 TBD | Practice
 2005-04-22 TBD | Qualifying
 2005-04-23 TBD | Feature Race | Winner: Heikki Kovalainen | Team: Arden International
-2005-04-24 TBD | Sprint Race
+2005-04-24 TBD | Sprint
 ```
 
 - One `Round` header per Grand Prix, then one line per session.
@@ -61,7 +61,7 @@ Round 1 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint
 - The circuit is the **official name of the circuit at the time
   the race takes place**; the city is the venue's town, not an
   address.
-- Sessions: Practice, Qualifying, Sprint Race, Feature Race.
+- Sessions: Practice, Qualifying, Sprint, Feature Race.
   The Feature Race is the main race and carries the result
   (`Winner: … | Team: …`). Sprint winners are not recorded here —
   they belong to the results compiler, not the calendar.
