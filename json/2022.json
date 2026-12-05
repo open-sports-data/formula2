@@ -1,0 +1,609 @@
+{
+  "competition": "Formula 2",
+  "season": 2022,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-03-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-03-18",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-03-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-03-20",
+          "time": null,
+          "result": {
+            "winner": "Théo Pourchaire",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Théo Pourchaire",
+        "team": "ART Grand Prix"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-03-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-03-25",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-03-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-03-27",
+          "time": null,
+          "result": {
+            "winner": "Felipe Drugovich",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Felipe Drugovich",
+        "team": "MP Motorsport"
+      },
+      "country": "SA",
+      "official_name": "Saudi Arabian Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Emilia Romagna Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-04-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-04-22",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-04-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-04-24",
+          "time": null,
+          "result": {
+            "winner": "Théo Pourchaire",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Théo Pourchaire",
+        "team": "ART Grand Prix"
+      },
+      "country": "IT",
+      "official_name": "Emilia Romagna Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Barcelona",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-05-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-05-20",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-05-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-05-22",
+          "time": null,
+          "result": {
+            "winner": "Felipe Drugovich",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Felipe Drugovich",
+        "team": "MP Motorsport"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-05-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-05-27",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-05-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-05-29",
+          "time": null,
+          "result": {
+            "winner": "Felipe Drugovich",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Felipe Drugovich",
+        "team": "MP Motorsport"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-06-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-06-10",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-06-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-06-12",
+          "time": null,
+          "result": {
+            "winner": "Dennis Hauger",
+            "team": "Prema Powerteam"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dennis Hauger",
+        "team": "Prema Powerteam"
+      },
+      "country": "AZ",
+      "official_name": "Azerbaijan Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-07-01",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-07-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-07-03",
+          "time": null,
+          "result": {
+            "winner": "Logan Sargeant",
+            "team": "Carlin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Logan Sargeant",
+        "team": "Carlin Motorsport"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-07-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-07-08",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-07-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-07-10",
+          "time": null,
+          "result": {
+            "winner": "Logan Sargeant",
+            "team": "Carlin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Logan Sargeant",
+        "team": "Carlin Motorsport"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-07-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-07-22",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-07-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-07-24",
+          "time": null,
+          "result": {
+            "winner": "Ayumu Iwasa",
+            "team": "DAMS"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ayumu Iwasa",
+        "team": "DAMS"
+      },
+      "country": "FR",
+      "official_name": "French Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-07-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-07-29",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-07-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-07-31",
+          "time": null,
+          "result": {
+            "winner": "Théo Pourchaire",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Théo Pourchaire",
+        "team": "ART Grand Prix"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-08-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-08-26",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-08-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-08-28",
+          "time": null,
+          "result": {
+            "winner": "Jack Doohan",
+            "team": "Virtuosi Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Doohan",
+        "team": "Virtuosi Racing"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 12,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-09-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-09-02",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-09-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-09-04",
+          "time": null,
+          "result": {
+            "winner": "Felipe Drugovich",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Felipe Drugovich",
+        "team": "MP Motorsport"
+      },
+      "country": "NL",
+      "official_name": "Dutch Grand Prix"
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-09-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-09-09",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-09-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-09-11",
+          "time": null,
+          "result": {
+            "winner": "Jehan Daruvala",
+            "team": "Prema Powerteam"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jehan Daruvala",
+        "team": "Prema Powerteam"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 14,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2022-11-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-11-18",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2022-11-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2022-11-20",
+          "time": null,
+          "result": {
+            "winner": "Ayumu Iwasa",
+            "team": "DAMS"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Ayumu Iwasa",
+        "team": "DAMS"
+      },
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
+    }
+  ]
+}

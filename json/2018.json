@@ -1,0 +1,523 @@
+{
+  "competition": "Formula 2",
+  "season": 2018,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-04-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-04-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-04-07",
+          "time": null,
+          "result": {
+            "winner": "Lando Norris",
+            "team": "Carlin Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-04-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lando Norris",
+        "team": "Carlin Motorsport"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-04-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-04-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-04-28",
+          "time": null,
+          "result": {
+            "winner": "Alexander Albon",
+            "team": "DAMS"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-04-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alexander Albon",
+        "team": "DAMS"
+      },
+      "country": "AZ",
+      "official_name": "Azerbaijan Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-05-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-05-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-05-12",
+          "time": null,
+          "result": {
+            "winner": "George Russell",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-05-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "George Russell",
+        "team": "ART Grand Prix"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-05-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-05-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-05-25",
+          "time": null,
+          "result": {
+            "winner": "Artem Markelov",
+            "team": "Russian Time"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Artem Markelov",
+        "team": "Russian Time"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-06-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-06-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-06-23",
+          "time": null,
+          "result": {
+            "winner": "George Russell",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-06-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "George Russell",
+        "team": "ART Grand Prix"
+      },
+      "country": "FR",
+      "official_name": "French Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-06-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-06-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-06-30",
+          "time": null,
+          "result": {
+            "winner": "George Russell",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-07-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "George Russell",
+        "team": "ART Grand Prix"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-07-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-07-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-07-07",
+          "time": null,
+          "result": {
+            "winner": "Alexander Albon",
+            "team": "DAMS"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-07-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alexander Albon",
+        "team": "DAMS"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-07-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-07-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-07-28",
+          "time": null,
+          "result": {
+            "winner": "Nyck de Vries",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-07-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nyck de Vries",
+        "team": "Prema Powerteam"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-08-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-08-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-08-25",
+          "time": null,
+          "result": {
+            "winner": "Nyck de Vries",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-08-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nyck de Vries",
+        "team": "Prema Powerteam"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-08-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-08-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-09-01",
+          "time": null,
+          "result": {
+            "winner": "Tadasuke Makino",
+            "team": "Russian Time"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-09-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tadasuke Makino",
+        "team": "Russian Time"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Russian Grand Prix",
+      "circuit": "Sochi Autodrom",
+      "location": "Sochi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-09-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-09-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-09-29",
+          "time": null,
+          "result": {
+            "winner": "Alexander Albon",
+            "team": "DAMS"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-09-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alexander Albon",
+        "team": "DAMS"
+      },
+      "country": "RU",
+      "official_name": "Russian Grand Prix"
+    },
+    {
+      "round": 12,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2018-11-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2018-11-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2018-11-24",
+          "time": null,
+          "result": {
+            "winner": "George Russell",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2018-11-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "George Russell",
+        "team": "ART Grand Prix"
+      },
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+# 2008 GP2 Series
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); race times 2007-2011 from the season calendar table (Local/UTC columns).
+# Coverage: finished rounds with Feature race winners and teams; race times are published (UTC) for 2007-2011, otherwise sessions are TBD (no times published).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+
+Round 1 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
+2008-04-25 TBD | Practice
+2008-04-25 TBD | Qualifying
+2008-04-26 14:00 UTC | Feature Race | Winner: Álvaro Parente | Team: Super Nova Racing
+2008-04-27 08:30 UTC | Sprint Race
+
+Round 2 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: yes | Country: TR | Official: Turkish Grand Prix
+2008-05-09 TBD | Practice
+2008-05-09 TBD | Qualifying
+2008-05-10 13:00 UTC | Feature Race | Winner: Giorgio Pantano | Team: Racing Engineering
+2008-05-11 08:30 UTC | Sprint Race
+
+Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: yes | Country: MC | Official: Monaco Grand Prix
+2008-05-22 TBD | Practice
+2008-05-23 TBD | Qualifying
+2008-05-23 09:15 UTC | Feature Race | Winner: Bruno Senna | Team: iSport International
+2008-05-24 14:00 UTC | Sprint Race
+
+Round 4 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: yes | Country: FR | Official: French Grand Prix
+2008-06-20 TBD | Practice
+2008-06-20 TBD | Qualifying
+2008-06-21 14:00 UTC | Feature Race | Winner: Giorgio Pantano | Team: Racing Engineering
+2008-06-22 08:30 UTC | Sprint Race
+
+Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2008-07-04 TBD | Practice
+2008-07-04 TBD | Qualifying
+2008-07-05 14:00 UTC | Feature Race | Winner: Giorgio Pantano | Team: Racing Engineering
+2008-07-06 08:30 UTC | Sprint Race
+
+Round 6 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: yes | Country: DE | Official: German Grand Prix
+2008-07-18 TBD | Practice
+2008-07-18 TBD | Qualifying
+2008-07-19 14:00 UTC | Feature Race | Winner: Giorgio Pantano | Team: Racing Engineering
+2008-07-20 08:30 UTC | Sprint Race
+
+Round 7 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
+2008-08-01 TBD | Practice
+2008-08-01 TBD | Qualifying
+2008-08-02 14:00 UTC | Feature Race | Winner: Lucas di Grassi | Team: Campos Racing
+2008-08-03 08:30 UTC | Sprint Race
+
+Round 8 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: yes | Country: ES | Official: European Grand Prix
+2008-08-22 TBD | Practice
+2008-08-22 TBD | Qualifying
+2008-08-23 14:00 UTC | Feature Race | Winner: Vitaly Petrov | Team: Campos Racing
+2008-08-24 08:30 UTC | Sprint Race
+
+Round 9 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
+2008-09-05 TBD | Practice
+2008-09-05 TBD | Qualifying
+2008-09-06 14:00 UTC | Feature Race | Winner: Romain Grosjean | Team: ART Grand Prix
+2008-09-07 08:30 UTC | Sprint Race
+
+Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+2008-09-12 TBD | Practice
+2008-09-12 TBD | Qualifying
+2008-09-13 14:00 UTC | Feature Race | Winner: Lucas di Grassi | Team: Campos Racing
+2008-09-14 08:30 UTC | Sprint Race

@@ -1,0 +1,94 @@
+# 2027 FIA Formula 2 Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
+# Coverage: calendar dates only; all session times TBD (not published yet).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
+2027-03-12 TBD | Practice
+2027-03-12 TBD | Qualifying
+2027-03-13 TBD | Sprint Race
+2027-03-14 TBD | Feature Race
+
+Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: yes | Country: SA | Official: Saudi Arabian Grand Prix
+2027-03-19 TBD | Practice
+2027-03-19 TBD | Qualifying
+2027-03-20 TBD | Sprint Race
+2027-03-21 TBD | Feature Race
+
+Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
+2027-04-02 TBD | Practice
+2027-04-02 TBD | Qualifying
+2027-04-03 TBD | Sprint Race
+2027-04-04 TBD | Feature Race
+
+Round 4 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: yes | Country: CA | Official: Canadian Grand Prix
+2027-05-21 TBD | Practice
+2027-05-21 TBD | Qualifying
+2027-05-22 TBD | Sprint Race
+2027-05-23 TBD | Feature Race
+
+Round 5 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
+2027-06-03 TBD | Practice
+2027-06-04 TBD | Qualifying
+2027-06-05 TBD | Sprint Race
+2027-06-06 TBD | Feature Race
+
+Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2027-07-02 TBD | Practice
+2027-07-02 TBD | Qualifying
+2027-07-03 TBD | Sprint Race
+2027-07-04 TBD | Feature Race
+
+Round 7 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
+2027-07-09 TBD | Practice
+2027-07-09 TBD | Qualifying
+2027-07-10 TBD | Sprint Race
+2027-07-11 TBD | Feature Race
+
+Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+2027-09-03 TBD | Practice
+2027-09-03 TBD | Qualifying
+2027-09-04 TBD | Sprint Race
+2027-09-05 TBD | Feature Race
+
+Round 9 | Spanish Grand Prix | Madring | Madrid | Sprint: yes | Country: ES | Official: Spanish Grand Prix
+2027-09-10 TBD | Practice
+2027-09-10 TBD | Qualifying
+2027-09-11 TBD | Sprint Race
+2027-09-12 TBD | Feature Race
+
+Round 10 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
+2027-09-24 TBD | Practice
+2027-09-24 TBD | Qualifying
+2027-09-25 TBD | Sprint Race
+2027-09-26 TBD | Feature Race
+
+Round 11 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: yes | Country: TR | Official: Turkish Grand Prix
+2027-10-01 TBD | Practice
+2027-10-01 TBD | Qualifying
+2027-10-02 TBD | Sprint Race
+2027-10-03 TBD | Feature Race
+
+Round 12 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: yes | Country: MX | Official: Mexico City Grand Prix
+2027-10-29 TBD | Practice
+2027-10-29 TBD | Qualifying
+2027-10-30 TBD | Sprint Race
+2027-10-31 TBD | Feature Race
+
+Round 13 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes | Country: QA | Official: Qatar Grand Prix
+2027-12-03 TBD | Practice
+2027-12-03 TBD | Qualifying
+2027-12-04 TBD | Sprint Race
+2027-12-05 TBD | Feature Race
+
+Round 14 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
+2027-12-10 TBD | Practice
+2027-12-10 TBD | Qualifying
+2027-12-11 TBD | Sprint Race
+2027-12-12 TBD | Feature Race

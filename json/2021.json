@@ -1,0 +1,393 @@
+{
+  "competition": "Formula 2",
+  "season": 2021,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-03-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-03-26",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint Race 1",
+          "date": "2021-03-27",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint Race 2",
+          "date": "2021-03-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-03-28",
+          "time": null,
+          "result": {
+            "winner": "Zhou Guanyu",
+            "team": "Virtuosi Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Zhou Guanyu",
+        "team": "Virtuosi Racing"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-05-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-05-21",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint Race 1",
+          "date": "2021-05-21",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint Race 2",
+          "date": "2021-05-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-05-22",
+          "time": null,
+          "result": {
+            "winner": "Théo Pourchaire",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Théo Pourchaire",
+        "team": "ART Grand Prix"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-06-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-06-04",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint Race 1",
+          "date": "2021-06-05",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint Race 2",
+          "date": "2021-06-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-06-06",
+          "time": null,
+          "result": {
+            "winner": "Jüri Vips",
+            "team": "Hitech Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jüri Vips",
+        "team": "Hitech Grand Prix"
+      },
+      "country": "AZ",
+      "official_name": "Azerbaijan Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-07-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-07-16",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint Race 1",
+          "date": "2021-07-17",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint Race 2",
+          "date": "2021-07-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-07-18",
+          "time": null,
+          "result": {
+            "winner": "Zhou Guanyu",
+            "team": "Virtuosi Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Zhou Guanyu",
+        "team": "Virtuosi Racing"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-09-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-09-10",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint Race 1",
+          "date": "2021-09-11",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint Race 2",
+          "date": "2021-09-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-09-12",
+          "time": null,
+          "result": {
+            "winner": "Oscar Piastri",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "Prema Racing"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Russian Grand Prix",
+      "circuit": "Sochi Autodrom",
+      "location": "Sochi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-09-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-09-24",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint Race 1",
+          "date": "2021-09-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-09-26",
+          "time": null,
+          "result": {
+            "winner": "Oscar Piastri",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "Prema Racing"
+      },
+      "country": "RU",
+      "official_name": "Russian Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-12-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-12-03",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint Race 1",
+          "date": "2021-12-04",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint Race 2",
+          "date": "2021-12-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-12-05",
+          "time": null,
+          "result": {
+            "winner": "Oscar Piastri",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "Prema Racing"
+      },
+      "country": "SA",
+      "official_name": "Saudi Arabian Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-12-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-12-10",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint Race 1",
+          "date": "2021-12-11",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint Race 2",
+          "date": "2021-12-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-12-12",
+          "time": null,
+          "result": {
+            "winner": "Oscar Piastri",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "Prema Racing"
+      },
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
+    }
+  ]
+}

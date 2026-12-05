@@ -1,0 +1,609 @@
+{
+  "competition": "Formula 2",
+  "season": 2024,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-02-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-02-29",
+          "time": "13:55"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-03-01",
+          "time": "14:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-03-02",
+          "time": "10:30",
+          "result": {
+            "winner": "Zane Maloney",
+            "team": "Rodin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Zane Maloney",
+        "team": "Rodin Motorsport"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-03-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-03-07",
+          "time": "15:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-03-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-03-09",
+          "time": "13:25",
+          "result": {
+            "winner": "Enzo Fittipaldi",
+            "team": "Van Amersfoort Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Enzo Fittipaldi",
+        "team": "Van Amersfoort Racing"
+      },
+      "country": "SA",
+      "official_name": "Saudi Arabian Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-03-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-03-22",
+          "time": "06:30"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-03-23",
+          "time": "03:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-03-24",
+          "time": "00:35",
+          "result": {
+            "winner": "Isack Hadjar",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Isack Hadjar",
+        "team": "Campos Racing"
+      },
+      "country": "AU",
+      "official_name": "Australian Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Emilia Romagna Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-05-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-05-17",
+          "time": "14:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-05-18",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-05-19",
+          "time": "08:00",
+          "result": {
+            "winner": "Isack Hadjar",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Isack Hadjar",
+        "team": "Campos Racing"
+      },
+      "country": "IT",
+      "official_name": "Emilia Romagna Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-05-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-05-24",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-05-25",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-05-26",
+          "time": "07:40",
+          "result": {
+            "winner": "Zak O'Sullivan",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Zak O'Sullivan",
+        "team": "ART Grand Prix"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-06-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-06-21",
+          "time": "13:55"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-06-22",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-06-23",
+          "time": "09:35",
+          "result": {
+            "winner": "Jak Crawford",
+            "team": "DAMS"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jak Crawford",
+        "team": "DAMS"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-06-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-06-28",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-06-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-06-30",
+          "time": null,
+          "result": {
+            "winner": "Gabriel Bortoleto",
+            "team": "Invicta Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gabriel Bortoleto",
+        "team": "Invicta Racing"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-07-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-07-05",
+          "time": "14:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-07-06",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-07-07",
+          "time": "08:55",
+          "result": {
+            "winner": "Isack Hadjar",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Isack Hadjar",
+        "team": "Campos Racing"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-07-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-07-19",
+          "time": "14:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-07-20",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-07-21",
+          "time": "08:05",
+          "result": {
+            "winner": "Andrea Kimi Antonelli",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Andrea Kimi Antonelli",
+        "team": "Prema Racing"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-07-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-07-26",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-07-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-07-28",
+          "time": null,
+          "result": {
+            "winner": "Isack Hadjar",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Isack Hadjar",
+        "team": "Campos Racing"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-08-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-08-30",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-08-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-09-01",
+          "time": null,
+          "result": {
+            "winner": "Gabriel Bortoleto",
+            "team": "Invicta Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gabriel Bortoleto",
+        "team": "Invicta Racing"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 12,
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-09-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-09-13",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-09-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-09-15",
+          "time": null,
+          "result": {
+            "winner": "Richard Verschoor",
+            "team": "Trident Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Richard Verschoor",
+        "team": "Trident Racing"
+      },
+      "country": "AZ",
+      "official_name": "Azerbaijan Grand Prix"
+    },
+    {
+      "round": 13,
+      "grand_prix": "Qatar Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-11-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-11-29",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-11-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-12-01",
+          "time": null,
+          "result": {
+            "winner": "Paul Aron",
+            "team": "Hitech Pulse-Eight"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Paul Aron",
+        "team": "Hitech Pulse-Eight"
+      },
+      "country": "QA",
+      "official_name": "Qatar Grand Prix"
+    },
+    {
+      "round": 14,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-12-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-12-06",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2024-12-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-12-08",
+          "time": null,
+          "result": {
+            "winner": "Joshua Dürksen",
+            "team": "AIX Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Joshua Dürksen",
+        "team": "AIX Racing"
+      },
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
+    }
+  ]
+}

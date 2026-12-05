@@ -1,0 +1,517 @@
+{
+  "competition": "Formula 2",
+  "season": 2005,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-04-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-04-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-04-23",
+          "time": null,
+          "result": {
+            "winner": "Heikki Kovalainen",
+            "team": "Arden International"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-04-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Heikki Kovalainen",
+        "team": "Arden International"
+      },
+      "country": "IT",
+      "official_name": "San Marino Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-05-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-05-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-05-07",
+          "time": null,
+          "result": {
+            "winner": "Gianmaria Bruni",
+            "team": "Coloni Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-05-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gianmaria Bruni",
+        "team": "Coloni Motorsport"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-05-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-05-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-05-21",
+          "time": null,
+          "result": {
+            "winner": "Adam Carroll",
+            "team": "Super Nova Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Adam Carroll",
+        "team": "Super Nova Racing"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-05-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-05-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-05-28",
+          "time": null,
+          "result": {
+            "winner": "Heikki Kovalainen",
+            "team": "Arden International"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-05-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Heikki Kovalainen",
+        "team": "Arden International"
+      },
+      "country": "DE",
+      "official_name": "European Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-07-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-07-02",
+          "time": null,
+          "result": {
+            "winner": "Heikki Kovalainen",
+            "team": "Arden International"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-07-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Heikki Kovalainen",
+        "team": "Arden International"
+      },
+      "country": "FR",
+      "official_name": "French Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-07-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-07-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-07-09",
+          "time": null,
+          "result": {
+            "winner": "Nico Rosberg",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-07-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "ART Grand Prix"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-07-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-07-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-07-23",
+          "time": null,
+          "result": {
+            "winner": "Nico Rosberg",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-07-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "ART Grand Prix"
+      },
+      "country": "DE",
+      "official_name": "German Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-07-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-07-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-07-30",
+          "time": null,
+          "result": {
+            "winner": "Neel Jani",
+            "team": "Racing Engineering"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-07-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Neel Jani",
+        "team": "Racing Engineering"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-08-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-08-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-08-20",
+          "time": null,
+          "result": {
+            "winner": "Alexandre Prémat",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-08-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alexandre Prémat",
+        "team": "ART Grand Prix"
+      },
+      "country": "TR",
+      "official_name": "Turkish Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-09-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-09-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-09-03",
+          "time": null,
+          "result": {
+            "winner": "Heikki Kovalainen",
+            "team": "Arden International"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-09-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Heikki Kovalainen",
+        "team": "Arden International"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-09-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-09-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-09-10",
+          "time": null,
+          "result": {
+            "winner": "Nelson Piquet Jr.",
+            "team": "Piquet GP"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-09-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet Jr.",
+        "team": "Piquet GP"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 12,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2005-09-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2005-09-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2005-09-29",
+          "time": null,
+          "result": {
+            "winner": "Nico Rosberg",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2005-09-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "ART Grand Prix"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "competition": "Formula 2",
+  "season": 2025,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-03-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-03-14",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-03-15",
+          "time": null
+        }
+      ],
+      "result": null,
+      "country": "AU",
+      "official_name": "Australian Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-04-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-04-11",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-04-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-04-13",
+          "time": null,
+          "result": {
+            "winner": "Alex Dunne",
+            "team": "Rodin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alex Dunne",
+        "team": "Rodin Motorsport"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-04-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-04-18",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-04-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-04-20",
+          "time": null,
+          "result": {
+            "winner": "Richard Verschoor",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Richard Verschoor",
+        "team": "MP Motorsport"
+      },
+      "country": "SA",
+      "official_name": "Saudi Arabian Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Emilia Romagna Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-05-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-16",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-05-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-05-18",
+          "time": null,
+          "result": {
+            "winner": "Alex Dunne",
+            "team": "Rodin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Alex Dunne",
+        "team": "Rodin Motorsport"
+      },
+      "country": "IT",
+      "official_name": "Emilia Romagna Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-05-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-23",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-05-24",
+          "time": "12:20"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-05-25",
+          "time": "13:45",
+          "result": {
+            "winner": "Jak Crawford",
+            "team": "DAMS"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jak Crawford",
+        "team": "DAMS"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-05-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-30",
+          "time": "13:55"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-05-31",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-06-01",
+          "time": "08:00",
+          "result": {
+            "winner": "Arvid Lindblad",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arvid Lindblad",
+        "team": "Campos Racing"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-06-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-06-27",
+          "time": "13:55"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-06-28",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-06-29",
+          "time": "08:00",
+          "result": {
+            "winner": "Richard Verschoor",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Richard Verschoor",
+        "team": "MP Motorsport"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-07-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-07-04",
+          "time": "13:55"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-07-05",
+          "time": "11:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-07-06",
+          "time": "10:05",
+          "result": {
+            "winner": "Jak Crawford",
+            "team": "DAMS"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jak Crawford",
+        "team": "DAMS"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-07-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-07-25",
+          "time": "13:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-07-26",
+          "time": "11:45"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-07-27",
+          "time": "08:00",
+          "result": {
+            "winner": "Roman Staněk",
+            "team": "Invicta Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Roman Staněk",
+        "team": "Invicta Racing"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-08-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-08-01",
+          "time": "13:55"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-08-02",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-08-03",
+          "time": "08:00",
+          "result": {
+            "winner": "Leonardo Fornaroli",
+            "team": "Invicta Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Leonardo Fornaroli",
+        "team": "Invicta Racing"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-09-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-09-05",
+          "time": "13:55"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-09-06",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-09-07",
+          "time": "07:45",
+          "result": {
+            "winner": "Luke Browning",
+            "team": "Hitech Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Luke Browning",
+        "team": "Hitech Grand Prix"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 12,
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-09-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-09-19",
+          "time": "10:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-09-20",
+          "time": "10:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-09-21",
+          "time": "07:00",
+          "result": {
+            "winner": "Jak Crawford",
+            "team": "DAMS"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jak Crawford",
+        "team": "DAMS"
+      },
+      "country": "AZ",
+      "official_name": "Azerbaijan Grand Prix"
+    },
+    {
+      "round": 13,
+      "grand_prix": "Qatar Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-11-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-11-28",
+          "time": "16:10"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-11-29",
+          "time": "16:20"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-11-30",
+          "time": "12:10",
+          "result": {
+            "winner": "Victor Martins",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Victor Martins",
+        "team": "ART Grand Prix"
+      },
+      "country": "QA",
+      "official_name": "Qatar Grand Prix"
+    },
+    {
+      "round": 14,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-12-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-12-05",
+          "time": "11:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2025-12-06",
+          "time": "12:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-12-07",
+          "time": "09:15",
+          "result": {
+            "winner": "Joshua Dürksen",
+            "team": "AIX Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Joshua Dürksen",
+        "team": "AIX Racing"
+      },
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
+    }
+  ]
+}

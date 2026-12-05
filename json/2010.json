@@ -1,0 +1,437 @@
+{
+  "competition": "Formula 2",
+  "season": 2010,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-05-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-05-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-05-08",
+          "time": "13:40",
+          "result": {
+            "winner": "Charles Pic",
+            "team": "Arden International"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-05-09",
+          "time": "08:35"
+        }
+      ],
+      "result": {
+        "winner": "Charles Pic",
+        "team": "Arden International"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-05-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-05-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-05-14",
+          "time": "09:15",
+          "result": {
+            "winner": "Sergio Pérez",
+            "team": "Addax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-05-15",
+          "time": "14:10"
+        }
+      ],
+      "result": {
+        "winner": "Sergio Pérez",
+        "team": "Addax Team"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-05-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-05-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-05-29",
+          "time": "12:40",
+          "result": {
+            "winner": "Pastor Maldonado",
+            "team": "Rapax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-05-30",
+          "time": "08:35"
+        }
+      ],
+      "result": {
+        "winner": "Pastor Maldonado",
+        "team": "Rapax Team"
+      },
+      "country": "TR",
+      "official_name": "Turkish Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Valencia Street Circuit",
+      "location": "Valencia",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-06-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-06-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-06-26",
+          "time": "13:40",
+          "result": {
+            "winner": "Pastor Maldonado",
+            "team": "Rapax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-06-27",
+          "time": "08:35"
+        }
+      ],
+      "result": {
+        "winner": "Pastor Maldonado",
+        "team": "Rapax Team"
+      },
+      "country": "ES",
+      "official_name": "European Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-07-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-07-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-07-10",
+          "time": "13:40",
+          "result": {
+            "winner": "Pastor Maldonado",
+            "team": "Rapax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-07-11",
+          "time": "08:35"
+        }
+      ],
+      "result": {
+        "winner": "Pastor Maldonado",
+        "team": "Rapax Team"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-07-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-07-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-07-24",
+          "time": "13:40",
+          "result": {
+            "winner": "Pastor Maldonado",
+            "team": "Rapax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-07-25",
+          "time": "08:35"
+        }
+      ],
+      "result": {
+        "winner": "Pastor Maldonado",
+        "team": "Rapax Team"
+      },
+      "country": "DE",
+      "official_name": "German Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-07-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-07-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-07-31",
+          "time": "13:40",
+          "result": {
+            "winner": "Pastor Maldonado",
+            "team": "Rapax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-08-01",
+          "time": "08:35"
+        }
+      ],
+      "result": {
+        "winner": "Pastor Maldonado",
+        "team": "Rapax Team"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-08-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-08-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-08-28",
+          "time": "13:40",
+          "result": {
+            "winner": "Pastor Maldonado",
+            "team": "Rapax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-08-29",
+          "time": "08:35"
+        }
+      ],
+      "result": {
+        "winner": "Pastor Maldonado",
+        "team": "Rapax Team"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-09-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-09-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-09-11",
+          "time": "13:40",
+          "result": {
+            "winner": "Sam Bird",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-09-12",
+          "time": "08:35"
+        }
+      ],
+      "result": {
+        "winner": "Sam Bird",
+        "team": "ART Grand Prix"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2010-11-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2010-11-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2010-11-13",
+          "time": "07:00",
+          "result": {
+            "winner": "Sergio Pérez",
+            "team": "Addax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2010-11-14",
+          "time": "09:30"
+        }
+      ],
+      "result": {
+        "winner": "Sergio Pérez",
+        "team": "Addax Team"
+      },
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "competition": "Formula 2",
+  "season": 2020,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-07-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-07-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-07-04",
+          "time": null,
+          "result": {
+            "winner": "Callum Ilott",
+            "team": "Virtuosi Racing"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-07-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Callum Ilott",
+        "team": "Virtuosi Racing"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-07-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-07-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-07-11",
+          "time": null,
+          "result": {
+            "winner": "Robert Shwartzman",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-07-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Robert Shwartzman",
+        "team": "Prema Powerteam"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-07-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-07-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-07-18",
+          "time": null,
+          "result": {
+            "winner": "Robert Shwartzman",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-07-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Robert Shwartzman",
+        "team": "Prema Powerteam"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-07-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-07-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-08-01",
+          "time": null,
+          "result": {
+            "winner": "Nikita Mazepin",
+            "team": "Hitech Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-08-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nikita Mazepin",
+        "team": "Hitech Grand Prix"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-08-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-08-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-08-08",
+          "time": null,
+          "result": {
+            "winner": "Callum Ilott",
+            "team": "Virtuosi Racing"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-08-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Callum Ilott",
+        "team": "Virtuosi Racing"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-08-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-08-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-08-15",
+          "time": null,
+          "result": {
+            "winner": "Nobuharu Matsushita",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-08-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nobuharu Matsushita",
+        "team": "MP Motorsport"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-08-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-08-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-08-29",
+          "time": null,
+          "result": {
+            "winner": "Yuki Tsunoda",
+            "team": "Carlin Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-08-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Yuki Tsunoda",
+        "team": "Carlin Motorsport"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-09-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-09-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-09-05",
+          "time": null,
+          "result": {
+            "winner": "Mick Schumacher",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-09-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mick Schumacher",
+        "team": "Prema Powerteam"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Tuscan Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia e San Piero",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-09-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-09-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-09-12",
+          "time": null,
+          "result": {
+            "winner": "Nikita Mazepin",
+            "team": "Hitech Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-09-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nikita Mazepin",
+        "team": "Hitech Grand Prix"
+      },
+      "country": "IT",
+      "official_name": "Tuscan Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Russian Grand Prix",
+      "circuit": "Sochi Autodrom",
+      "location": "Sochi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-09-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-09-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-09-26",
+          "time": null,
+          "result": {
+            "winner": "Mick Schumacher",
+            "team": "Prema Racing"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-09-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mick Schumacher",
+        "team": "Prema Racing"
+      },
+      "country": "RU",
+      "official_name": "Russian Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-11-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-11-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-11-28",
+          "time": null,
+          "result": {
+            "winner": "Felipe Drugovich",
+            "team": "MP Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-11-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Drugovich",
+        "team": "MP Motorsport"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 12,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2020-12-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2020-12-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2020-12-05",
+          "time": null,
+          "result": {
+            "winner": "Yuki Tsunoda",
+            "team": "Carlin Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2020-12-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Yuki Tsunoda",
+        "team": "Carlin Motorsport"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    }
+  ]
+}

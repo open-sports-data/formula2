@@ -1,0 +1,76 @@
+# 2014 GP2 Series
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); race times 2007-2011 from the season calendar table (Local/UTC columns).
+# Coverage: finished rounds with Feature race winners and teams; session times are TBD (no session times published in the round articles).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
+2014-04-04 TBD | Practice
+2014-04-04 TBD | Qualifying
+2014-04-05 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
+2014-04-06 TBD | Sprint Race
+
+Round 2 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
+2014-05-09 TBD | Practice
+2014-05-09 TBD | Qualifying
+2014-05-10 TBD | Feature Race | Winner: Johnny Cecotto Jr. | Team: Trident Racing
+2014-05-11 TBD | Sprint Race
+
+Round 3 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
+2014-05-22 TBD | Practice
+2014-05-23 TBD | Qualifying
+2014-05-23 TBD | Feature Race | Winner: Jolyon Palmer | Team: DAMS
+2014-05-24 TBD | Sprint Race
+
+Round 4 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
+2014-06-20 TBD | Practice
+2014-06-20 TBD | Qualifying
+2014-06-21 TBD | Feature Race | Winner: Felipe Nasr | Team: Carlin Motorsport
+2014-06-22 TBD | Sprint Race
+
+Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2014-07-04 TBD | Practice
+2014-07-04 TBD | Qualifying
+2014-07-05 TBD | Feature Race | Winner: Mitch Evans | Team: Russian Time
+2014-07-06 TBD | Sprint Race
+
+Round 6 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: yes | Country: DE | Official: German Grand Prix
+2014-07-18 TBD | Practice
+2014-07-18 TBD | Qualifying
+2014-07-19 TBD | Feature Race | Winner: Mitch Evans | Team: Russian Time
+2014-07-20 TBD | Sprint Race
+
+Round 7 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
+2014-07-25 TBD | Practice
+2014-07-25 TBD | Qualifying
+2014-07-26 TBD | Feature Race | Winner: Arthur Pic | Team: Campos Racing
+2014-07-27 TBD | Sprint Race
+
+Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
+2014-08-22 TBD | Practice
+2014-08-22 TBD | Qualifying
+2014-08-23 TBD | Feature Race | Winner: Raffaele Marciello | Team: Racing Engineering
+2014-08-24 TBD | Sprint Race
+
+Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+2014-09-05 TBD | Practice
+2014-09-05 TBD | Qualifying
+2014-09-06 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
+2014-09-07 TBD | Sprint Race
+
+Round 10 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
+2014-10-10 TBD | Practice
+2014-10-10 TBD | Qualifying
+2014-10-11 TBD | Feature Race | Winner: Jolyon Palmer | Team: DAMS
+2014-10-12 TBD | Sprint Race
+
+Round 11 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
+2014-11-21 TBD | Practice
+2014-11-21 TBD | Qualifying
+2014-11-22 TBD | Feature Race | Winner: Stoffel Vandoorne | Team: ART Grand Prix
+2014-11-23 TBD | Sprint Race

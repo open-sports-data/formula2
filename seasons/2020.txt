@@ -1,0 +1,82 @@
+# 2020 FIA Formula 2 Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
+# Coverage: finished rounds with Feature race winners and teams; session times are TBD (no session times published in the round articles).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+
+Round 1 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
+2020-07-03 TBD | Practice
+2020-07-03 TBD | Qualifying
+2020-07-04 TBD | Feature Race | Winner: Callum Ilott | Team: Virtuosi Racing
+2020-07-05 TBD | Sprint Race
+
+Round 2 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
+2020-07-10 TBD | Practice
+2020-07-10 TBD | Qualifying
+2020-07-11 TBD | Feature Race | Winner: Robert Shwartzman | Team: Prema Powerteam
+2020-07-12 TBD | Sprint Race
+
+Round 3 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
+2020-07-17 TBD | Practice
+2020-07-17 TBD | Qualifying
+2020-07-18 TBD | Feature Race | Winner: Robert Shwartzman | Team: Prema Powerteam
+2020-07-19 TBD | Sprint Race
+
+Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2020-07-31 TBD | Practice
+2020-07-31 TBD | Qualifying
+2020-08-01 TBD | Feature Race | Winner: Nikita Mazepin | Team: Hitech Grand Prix
+2020-08-02 TBD | Sprint Race
+
+Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2020-08-07 TBD | Practice
+2020-08-07 TBD | Qualifying
+2020-08-08 TBD | Feature Race | Winner: Callum Ilott | Team: Virtuosi Racing
+2020-08-09 TBD | Sprint Race
+
+Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
+2020-08-14 TBD | Practice
+2020-08-14 TBD | Qualifying
+2020-08-15 TBD | Feature Race | Winner: Nobuharu Matsushita | Team: MP Motorsport
+2020-08-16 TBD | Sprint Race
+
+Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
+2020-08-28 TBD | Practice
+2020-08-28 TBD | Qualifying
+2020-08-29 TBD | Feature Race | Winner: Yuki Tsunoda | Team: Carlin Motorsport
+2020-08-30 TBD | Sprint Race
+
+Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+2020-09-04 TBD | Practice
+2020-09-04 TBD | Qualifying
+2020-09-05 TBD | Feature Race | Winner: Mick Schumacher | Team: Prema Powerteam
+2020-09-06 TBD | Sprint Race
+
+Round 9 | Tuscan Grand Prix | Mugello Circuit | Scarperia e San Piero | Sprint: yes | Country: IT | Official: Tuscan Grand Prix
+2020-09-11 TBD | Practice
+2020-09-11 TBD | Qualifying
+2020-09-12 TBD | Feature Race | Winner: Nikita Mazepin | Team: Hitech Grand Prix
+2020-09-13 TBD | Sprint Race
+
+Round 10 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
+2020-09-25 TBD | Practice
+2020-09-25 TBD | Qualifying
+2020-09-26 TBD | Feature Race | Winner: Mick Schumacher | Team: Prema Racing
+2020-09-27 TBD | Sprint Race
+
+Round 11 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
+2020-11-27 TBD | Practice
+2020-11-27 TBD | Qualifying
+2020-11-28 TBD | Feature Race | Winner: Felipe Drugovich | Team: MP Motorsport
+2020-11-29 TBD | Sprint Race
+
+Round 12 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
+2020-12-04 TBD | Practice
+2020-12-04 TBD | Qualifying
+2020-12-05 TBD | Feature Race | Winner: Yuki Tsunoda | Team: Carlin Motorsport
+2020-12-06 TBD | Sprint Race

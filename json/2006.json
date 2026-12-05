@@ -1,0 +1,474 @@
+{
+  "competition": "Formula 2",
+  "season": 2006,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Valencia Grand Prix",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-04-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-04-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-04-08",
+          "time": null,
+          "result": {
+            "winner": "Nelson Piquet Jr.",
+            "team": "Piquet Sports"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-04-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet Jr.",
+        "team": "Piquet Sports"
+      },
+      "country": "ES",
+      "official_name": "Valencia Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-04-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-04-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-04-22",
+          "time": null,
+          "result": {
+            "winner": "Gianmaria Bruni",
+            "team": "Trident Racing"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-04-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gianmaria Bruni",
+        "team": "Trident Racing"
+      },
+      "country": "IT",
+      "official_name": "San Marino Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-05-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-05-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-05-06",
+          "time": null,
+          "result": {
+            "winner": "Lewis Hamilton",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-05-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "ART Grand Prix"
+      },
+      "country": "DE",
+      "official_name": "European Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-05-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-05-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-05-13",
+          "time": null,
+          "result": {
+            "winner": "Alexandre Prémat",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-05-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alexandre Prémat",
+        "team": "ART Grand Prix"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-05-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-05-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-05-27",
+          "time": null,
+          "result": {
+            "winner": "Lewis Hamilton",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "ART Grand Prix"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-06-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-06-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-06-10",
+          "time": null,
+          "result": {
+            "winner": "Lewis Hamilton",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-06-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "ART Grand Prix"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-07-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-07-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-07-15",
+          "time": null,
+          "result": {
+            "winner": "Timo Glock",
+            "team": "iSport International"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-07-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Timo Glock",
+        "team": "iSport International"
+      },
+      "country": "FR",
+      "official_name": "French Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-07-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-07-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-07-29",
+          "time": null,
+          "result": {
+            "winner": "Gianmaria Bruni",
+            "team": "Trident Racing"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-07-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gianmaria Bruni",
+        "team": "Trident Racing"
+      },
+      "country": "DE",
+      "official_name": "German Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-08-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-08-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-08-05",
+          "time": null,
+          "result": {
+            "winner": "Nelson Piquet Jr.",
+            "team": "Piquet Sports"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-08-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet Jr.",
+        "team": "Piquet Sports"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-08-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-08-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-08-26",
+          "time": null,
+          "result": {
+            "winner": "Nelson Piquet Jr.",
+            "team": "Piquet Sports"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-08-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet Jr.",
+        "team": "Piquet Sports"
+      },
+      "country": "TR",
+      "official_name": "Turkish Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2006-09-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2006-09-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2006-09-09",
+          "time": null,
+          "result": {
+            "winner": "Giorgio Pantano",
+            "team": "Fisichella Motor Sport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2006-09-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Giorgio Pantano",
+        "team": "Fisichella Motor Sport"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "competition": "Formula 2",
+  "season": 2012,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-03-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-03-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-03-24",
+          "time": null,
+          "result": {
+            "winner": "Luiz Razia",
+            "team": "Arden International"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-03-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Luiz Razia",
+        "team": "Arden International"
+      },
+      "country": "MY",
+      "official_name": "Malaysian Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-04-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-04-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-04-21",
+          "time": null,
+          "result": {
+            "winner": "Davide Valsecchi",
+            "team": "DAMS"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-04-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Davide Valsecchi",
+        "team": "DAMS"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-04-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-04-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-04-27",
+          "time": null,
+          "result": {
+            "winner": "Davide Valsecchi",
+            "team": "DAMS"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-04-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Davide Valsecchi",
+        "team": "DAMS"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-05-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-05-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-05-12",
+          "time": null,
+          "result": {
+            "winner": "Giedo van der Garde",
+            "team": "Caterham Racing"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-05-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Giedo van der Garde",
+        "team": "Caterham Racing"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-05-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-05-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-05-25",
+          "time": null,
+          "result": {
+            "winner": "Johnny Cecotto Jr.",
+            "team": "Addax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Johnny Cecotto Jr.",
+        "team": "Addax Team"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Valencia Street Circuit",
+      "location": "Valencia",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-06-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-06-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-06-23",
+          "time": null,
+          "result": {
+            "winner": "Esteban Gutiérrez",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-06-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Esteban Gutiérrez",
+        "team": "ART Grand Prix"
+      },
+      "country": "ES",
+      "official_name": "European Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-07-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-07-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-07-07",
+          "time": null,
+          "result": {
+            "winner": "Esteban Gutiérrez",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-07-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Esteban Gutiérrez",
+        "team": "ART Grand Prix"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-07-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-07-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-07-21",
+          "time": null,
+          "result": {
+            "winner": "Johnny Cecotto Jr.",
+            "team": "Addax Team"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-07-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Johnny Cecotto Jr.",
+        "team": "Addax Team"
+      },
+      "country": "DE",
+      "official_name": "German Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-07-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-07-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-07-28",
+          "time": null,
+          "result": {
+            "winner": "Max Chilton",
+            "team": "Carlin Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-07-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Chilton",
+        "team": "Carlin Motorsport"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-08-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-08-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-09-01",
+          "time": null,
+          "result": {
+            "winner": "Marcus Ericsson",
+            "team": "iSport International"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-09-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Marcus Ericsson",
+        "team": "iSport International"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-09-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-09-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-09-08",
+          "time": null,
+          "result": {
+            "winner": "Luca Filippi",
+            "team": "Scuderia Coloni"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-09-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Luca Filippi",
+        "team": "Scuderia Coloni"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 12,
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-09-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-09-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-09-22",
+          "time": null,
+          "result": {
+            "winner": "Max Chilton",
+            "team": "Carlin Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2012-09-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Chilton",
+        "team": "Carlin Motorsport"
+      },
+      "country": "SG",
+      "official_name": "Singapore Grand Prix"
+    }
+  ]
+}

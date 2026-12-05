@@ -1,0 +1,94 @@
+# 2025 FIA Formula 2 Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
+# Coverage: finished rounds with Feature race winners and teams; session times where stated in the round articles, otherwise TBD.
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+# Note: Melbourne (round 1): the Feature race was cancelled (rain). No Feature race event is listed for this round.
+
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
+2025-03-14 TBD | Practice
+2025-03-14 TBD | Qualifying
+2025-03-15 TBD | Sprint Race
+
+Round 2 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
+2025-04-11 TBD | Practice
+2025-04-11 TBD | Qualifying
+2025-04-12 TBD | Sprint Race
+2025-04-13 TBD | Feature Race | Winner: Alex Dunne | Team: Rodin Motorsport
+
+Round 3 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: yes | Country: SA | Official: Saudi Arabian Grand Prix
+2025-04-18 TBD | Practice
+2025-04-18 TBD | Qualifying
+2025-04-19 TBD | Sprint Race
+2025-04-20 TBD | Feature Race | Winner: Richard Verschoor | Team: MP Motorsport
+
+Round 4 | Emilia Romagna Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: yes | Country: IT | Official: Emilia Romagna Grand Prix
+2025-05-16 TBD | Practice
+2025-05-16 TBD | Qualifying
+2025-05-17 TBD | Sprint Race
+2025-05-18 TBD | Feature Race | Winner: Alex Dunne | Team: Rodin Motorsport
+
+Round 5 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
+2025-05-22 TBD | Practice
+2025-05-23 TBD | Qualifying
+2025-05-24 12:20 UTC | Sprint Race
+2025-05-25 13:45 UTC | Feature Race | Winner: Jak Crawford | Team: DAMS
+
+Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
+2025-05-30 TBD | Practice
+2025-05-30 13:55 UTC | Qualifying
+2025-05-31 12:15 UTC | Sprint Race
+2025-06-01 08:00 UTC | Feature Race | Winner: Arvid Lindblad | Team: Campos Racing
+
+Round 7 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
+2025-06-27 TBD | Practice
+2025-06-27 13:55 UTC | Qualifying
+2025-06-28 12:15 UTC | Sprint Race
+2025-06-29 08:00 UTC | Feature Race | Winner: Richard Verschoor | Team: MP Motorsport
+
+Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2025-07-04 TBD | Practice
+2025-07-04 13:55 UTC | Qualifying
+2025-07-05 11:15 UTC | Sprint Race
+2025-07-06 10:05 UTC | Feature Race | Winner: Jak Crawford | Team: DAMS
+
+Round 9 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
+2025-07-25 TBD | Practice
+2025-07-25 13:00 UTC | Qualifying
+2025-07-26 11:45 UTC | Sprint Race
+2025-07-27 08:00 UTC | Feature Race | Winner: Roman Staněk | Team: Invicta Racing
+
+Round 10 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
+2025-08-01 TBD | Practice
+2025-08-01 13:55 UTC | Qualifying
+2025-08-02 12:15 UTC | Sprint Race
+2025-08-03 08:00 UTC | Feature Race | Winner: Leonardo Fornaroli | Team: Invicta Racing
+
+Round 11 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+2025-09-05 TBD | Practice
+2025-09-05 13:55 UTC | Qualifying
+2025-09-06 12:15 UTC | Sprint Race
+2025-09-07 07:45 UTC | Feature Race | Winner: Luke Browning | Team: Hitech Grand Prix
+
+Round 12 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
+2025-09-19 TBD | Practice
+2025-09-19 10:00 UTC | Qualifying
+2025-09-20 10:15 UTC | Sprint Race
+2025-09-21 07:00 UTC | Feature Race | Winner: Jak Crawford | Team: DAMS
+
+Round 13 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes | Country: QA | Official: Qatar Grand Prix
+2025-11-28 TBD | Practice
+2025-11-28 16:10 UTC | Qualifying
+2025-11-29 16:20 UTC | Sprint Race
+2025-11-30 12:10 UTC | Feature Race | Winner: Victor Martins | Team: ART Grand Prix
+
+Round 14 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
+2025-12-05 TBD | Practice
+2025-12-05 11:00 UTC | Qualifying
+2025-12-06 12:15 UTC | Sprint Race
+2025-12-07 09:15 UTC | Feature Race | Winner: Joshua Dürksen | Team: AIX Racing

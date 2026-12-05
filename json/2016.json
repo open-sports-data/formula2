@@ -1,0 +1,480 @@
+{
+  "competition": "Formula 2",
+  "season": 2016,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-05-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-05-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-05-14",
+          "time": null,
+          "result": {
+            "winner": "Norman Nato",
+            "team": "Racing Engineering"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-05-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Norman Nato",
+        "team": "Racing Engineering"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-05-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-05-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-05-27",
+          "time": null,
+          "result": {
+            "winner": "Artem Markelov",
+            "team": "Russian Time"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-05-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Artem Markelov",
+        "team": "Russian Time"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-06-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-06-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-06-18",
+          "time": null,
+          "result": {
+            "winner": "Antonio Giovinazzi",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-06-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Antonio Giovinazzi",
+        "team": "Prema Powerteam"
+      },
+      "country": "AZ",
+      "official_name": "European Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-07-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-07-02",
+          "time": null,
+          "result": {
+            "winner": "Mitch Evans",
+            "team": "Campos Racing"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-07-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mitch Evans",
+        "team": "Campos Racing"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-07-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-07-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-07-09",
+          "time": null,
+          "result": {
+            "winner": "Pierre Gasly",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-07-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Pierre Gasly",
+        "team": "Prema Powerteam"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-07-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-07-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-07-23",
+          "time": null,
+          "result": {
+            "winner": "Pierre Gasly",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-07-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Pierre Gasly",
+        "team": "Prema Powerteam"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-07-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-07-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-07-30",
+          "time": null,
+          "result": {
+            "winner": "Sergey Sirotkin",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-07-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sergey Sirotkin",
+        "team": "ART Grand Prix"
+      },
+      "country": "DE",
+      "official_name": "German Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-08-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-08-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-08-27",
+          "time": null,
+          "result": {
+            "winner": "Pierre Gasly",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Pierre Gasly",
+        "team": "Prema Powerteam"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-09-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-09-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-09-03",
+          "time": null,
+          "result": {
+            "winner": "Antonio Giovinazzi",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-09-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Antonio Giovinazzi",
+        "team": "Prema Powerteam"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-09-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-09-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-10-01",
+          "time": null,
+          "result": {
+            "winner": "Antonio Giovinazzi",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-10-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Antonio Giovinazzi",
+        "team": "Prema Powerteam"
+      },
+      "country": "MY",
+      "official_name": "Malaysian Grand Prix"
+    },
+    {
+      "round": 11,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2016-11-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2016-11-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2016-11-26",
+          "time": null,
+          "result": {
+            "winner": "Pierre Gasly",
+            "team": "Prema Powerteam"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint Race",
+          "date": "2016-11-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Pierre Gasly",
+        "team": "Prema Powerteam"
+      },
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
+    }
+  ]
+}

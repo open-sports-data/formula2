@@ -1,0 +1,70 @@
+# 2009 GP2 Series
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); race times 2007-2011 from the season calendar table (Local/UTC columns).
+# Coverage: finished rounds with Feature race winners and teams; race times are published (UTC) for 2007-2011, otherwise sessions are TBD (no times published).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Practice, Qualifying, Sprint Race, Feature Race. Times are UTC.
+
+Round 1 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
+2009-05-08 TBD | Practice
+2009-05-08 TBD | Qualifying
+2009-05-09 14:00 UTC | Feature Race | Winner: Romain Grosjean | Team: Addax Team
+2009-05-10 08:30 UTC | Sprint Race
+
+Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: yes | Country: MC | Official: Monaco Grand Prix
+2009-05-21 TBD | Practice
+2009-05-22 TBD | Qualifying
+2009-05-22 09:15 UTC | Feature Race | Winner: Romain Grosjean | Team: Addax Team
+2009-05-23 14:00 UTC | Sprint Race
+
+Round 3 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: yes | Country: TR | Official: Turkish Grand Prix
+2009-06-05 TBD | Practice
+2009-06-05 TBD | Qualifying
+2009-06-06 13:00 UTC | Feature Race | Winner: Vitaly Petrov | Team: Addax Team
+2009-06-07 08:30 UTC | Sprint Race
+
+Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2009-06-19 TBD | Practice
+2009-06-19 TBD | Qualifying
+2009-06-20 14:00 UTC | Feature Race | Winner: Alberto Valerio | Team: Piquet GP
+2009-06-21 08:30 UTC | Sprint Race
+
+Round 5 | German Grand Prix | Nürburgring | Nürburg | Sprint: yes | Country: DE | Official: German Grand Prix
+2009-07-10 TBD | Practice
+2009-07-10 TBD | Qualifying
+2009-07-11 14:00 UTC | Feature Race | Winner: Nico Hülkenberg | Team: ART Grand Prix
+2009-07-12 08:30 UTC | Sprint Race
+
+Round 6 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
+2009-07-24 TBD | Practice
+2009-07-24 TBD | Qualifying
+2009-07-25 14:00 UTC | Feature Race | Winner: Nico Hülkenberg | Team: ART Grand Prix
+2009-07-26 08:30 UTC | Sprint Race
+
+Round 7 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: yes | Country: ES | Official: European Grand Prix
+2009-08-21 TBD | Practice
+2009-08-21 TBD | Qualifying
+2009-08-22 14:00 UTC | Feature Race | Winner: Vitaly Petrov | Team: Addax Team
+2009-08-23 08:30 UTC | Sprint Race
+
+Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
+2009-08-28 TBD | Practice
+2009-08-28 TBD | Qualifying
+2009-08-29 14:00 UTC | Feature Race | Winner: Álvaro Parente | Team: Ocean Racing Technology
+2009-08-30 08:30 UTC | Sprint Race
+
+Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+2009-09-11 TBD | Practice
+2009-09-11 TBD | Qualifying
+2009-09-12 14:00 UTC | Feature Race | Winner: Giedo van der Garde | Team: iSport International
+2009-09-13 08:30 UTC | Sprint Race
+
+Round 10 | Portuguese Grand Prix | Autódromo Internacional do Algarve | Portimão | Sprint: yes | Country: PT | Official: Portuguese Grand Prix
+2009-09-18 TBD | Practice
+2009-09-18 TBD | Qualifying
+2009-09-19 13:00 UTC | Feature Race | Winner: Nico Hülkenberg | Team: ART Grand Prix
+2009-09-20 11:45 UTC | Sprint Race
