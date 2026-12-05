@@ -589,25 +589,25 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-12-04",
-          "time": null
+          "time": "07:05"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2026-12-04",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "SPRINT",
           "display": "Sprint Race",
           "date": "2026-12-05",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-12-06",
-          "time": null
+          "time": "09:15"
         }
       ],
       "result": null,
