@@ -589,28 +589,35 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-12-04",
-          "time": "07:05"
+          "time": null
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2026-12-04",
-          "time": "11:00"
+          "time": null
         },
         {
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-12-05",
-          "time": "12:15"
+          "time": null
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-12-06",
-          "time": "09:15"
+          "time": null,
+          "result": {
+            "winner": "Alex Dunne",
+            "team": "Rodin Motorsport"
+          }
         }
       ],
-      "result": null,
+      "result": {
+        "winner": "Alex Dunne",
+        "team": "Rodin Motorsport"
+      },
       "country": "AE",
       "official_name": "Abu Dhabi Grand Prix"
     }

@@ -8,7 +8,7 @@
 #   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
 # Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
-# Note: Baku (round 12) ran a split format: one Sprint, two Feature races (Feature Race 1 on Friday, Feature Race 2 on Saturday) and two qualifying sessions, after the round was moved forward a day. The round result is the winner of Feature Race 2. Yas Island (round 14) was in progress at the time of writing (5 December 2026): sessions TBD, result pending.
+# Note: Baku (round 12) ran a split format: one Sprint, two Feature races (Feature Race 1 on Friday, Feature Race 2 on Saturday) and two qualifying sessions, after the round was moved forward a day. The round result is the winner of Feature Race 2.
 
 Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
 2026-03-06 TBD | Practice
@@ -94,4 +94,4 @@ Round 14 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes |
 2026-12-04 TBD | Practice
 2026-12-04 TBD | Qualifying
 2026-12-05 TBD | Sprint
-2026-12-06 TBD | Feature Race
+2026-12-06 TBD | Feature Race | Winner: Alex Dunne | Team: Rodin Motorsport
