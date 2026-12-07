@@ -18185,32 +18185,268 @@
       "date": "2026-12-06",
       "article": null,
       "sessions": {
-        "FEATURE": {
+        "SPRINT": {
           "classification": [
             {
               "pos": 1,
+              "driver": "Dino Beganovic",
+              "number": 7,
+              "nationality": "SE",
+              "team": "DAMS Lucas Oil",
+              "team_nationality": "FR",
+              "points": 10,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 2,
+              "driver": "Gabriele Minì",
+              "number": 9,
+              "nationality": "IT",
+              "team": "MP Motorsport",
+              "team_nationality": "NL",
+              "points": 8,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 3,
+              "driver": "Nikola Tsolov",
+              "number": 6,
+              "nationality": "BG",
+              "team": "Campos Racing",
+              "team_nationality": "ES",
+              "points": 7,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 4,
+              "driver": "Joshua Dürksen",
+              "number": 2,
+              "nationality": "PY",
+              "team": "Invicta Racing",
+              "team_nationality": "GB",
+              "points": 5,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Dunne",
+              "number": 15,
+              "nationality": null,
+              "team": "Rodin Motorsport",
+              "team_nationality": "NZ",
+              "points": 4,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 6,
+              "driver": "Noel León",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Campos Racing",
+              "team_nationality": "ES",
+              "points": 3,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 7,
               "driver": "Freddie Slater",
               "number": 1,
               "nationality": "GB",
               "team": "Invicta Racing",
               "team_nationality": "GB",
               "points": 2,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 8,
+              "driver": "Oliver Goethe",
+              "number": 10,
+              "nationality": "DE",
+              "team": "MP Motorsport",
+              "team_nationality": "NL",
+              "points": 1,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 9,
+              "driver": "Laurens van Hoepen",
+              "number": 24,
+              "nationality": "NL",
+              "team": "Trident",
+              "team_nationality": "IT",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 10,
+              "driver": "Mari Boya",
+              "number": 12,
+              "nationality": "ES",
+              "team": "Prema Racing",
+              "team_nationality": "IT",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 11,
+              "driver": "Ritomo Miyata",
+              "number": 3,
+              "nationality": "JP",
+              "team": "Hitech",
+              "team_nationality": "GB",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 12,
+              "driver": "Roman Bilinski",
+              "number": 4,
+              "nationality": "PL",
+              "team": "Hitech",
+              "team_nationality": "GB",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 13,
+              "driver": "Martinius Stenshorne",
+              "number": 14,
+              "nationality": "NO",
+              "team": "Rodin Motorsport",
+              "team_nationality": "NZ",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 14,
+              "driver": "Tuukka Taponen",
+              "number": 16,
+              "nationality": "FI",
+              "team": "ART Grand Prix",
+              "team_nationality": "FR",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 15,
+              "driver": "Emerson Fittipaldi Jr.",
+              "number": 20,
+              "nationality": "BR",
+              "team": "AIX Racing",
+              "team_nationality": "AE",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 16,
+              "driver": "Nicola Lacorte",
+              "number": 11,
+              "nationality": "IT",
+              "team": "Prema Racing",
+              "team_nationality": "IT",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 17,
+              "driver": "Sebastián Montoya",
+              "number": 8,
+              "nationality": "CO",
+              "team": "DAMS Lucas Oil",
+              "team_nationality": "FR",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 18,
+              "driver": "Tasanapol Inthraphuvasak",
+              "number": 17,
+              "nationality": "TH",
+              "team": "ART Grand Prix",
+              "team_nationality": "FR",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 19,
+              "driver": "John Bennett",
+              "number": 25,
+              "nationality": "GB",
+              "team": "Trident",
+              "team_nationality": "IT",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 20,
+              "driver": "Rafael Villagómez",
+              "number": 23,
+              "nationality": "MX",
+              "team": "Van Amersfoort Racing",
+              "team_nationality": "NL",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 21,
+              "driver": "Nico Pino",
+              "number": 21,
+              "nationality": "GB",
+              "team": "AIX Racing",
+              "team_nationality": "AE",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 22,
+              "driver": "Ugo Ugochukwu",
+              "number": 22,
+              "nationality": "US",
+              "team": "Van Amersfoort Racing",
+              "team_nationality": "NL",
+              "points": 0,
               "status": "DNF",
               "time": null
             }
           ],
-          "fastest_lap": null,
+          "fastest_lap": {
+            "driver": "R. Villagómez",
+            "time": null,
+            "point": true,
+            "point_note": null
+          },
           "source": "matrix",
           "standings_drivers": [
             {
               "pos": 1,
               "driver": "Alex Dunne",
               "number": 15,
-              "nationality": "IE",
+              "nationality": null,
               "team": "Rodin Motorsport",
               "team_nationality": "NZ",
-              "points": 219,
-              "champion": true
+              "points": 223,
+              "champion": false
             },
             {
               "pos": 2,
@@ -18219,7 +18455,7 @@
               "nationality": "BG",
               "team": "Campos Racing",
               "team_nationality": "ES",
-              "points": 213,
+              "points": 220,
               "champion": false
             },
             {
@@ -18239,7 +18475,7 @@
               "nationality": "IT",
               "team": "MP Motorsport",
               "team_nationality": "NL",
-              "points": 175,
+              "points": 183,
               "champion": false
             },
             {
@@ -18249,7 +18485,7 @@
               "nationality": "MX",
               "team": "Campos Racing",
               "team_nationality": "ES",
-              "points": 157,
+              "points": 160,
               "champion": false
             },
             {
@@ -18259,7 +18495,7 @@
               "nationality": "SE",
               "team": "DAMS Lucas Oil",
               "team_nationality": "FR",
-              "points": 137,
+              "points": 147,
               "champion": false
             },
             {
@@ -18279,7 +18515,7 @@
               "nationality": "PY",
               "team": "Invicta Racing",
               "team_nationality": "GB",
-              "points": 100,
+              "points": 105,
               "champion": false
             },
             {
@@ -18329,7 +18565,7 @@
               "nationality": "DE",
               "team": "MP Motorsport",
               "team_nationality": "NL",
-              "points": 55,
+              "points": 56,
               "champion": false
             },
             {
@@ -18471,6 +18707,16 @@
               "team_nationality": "IT",
               "points": 0,
               "champion": false
+            },
+            {
+              "pos": 28,
+              "driver": "Tuukka Taponen",
+              "number": 16,
+              "nationality": "FI",
+              "team": "ART Grand Prix",
+              "team_nationality": "FR",
+              "points": 0,
+              "champion": false
             }
           ],
           "standings_teams": [
@@ -18478,35 +18724,35 @@
               "pos": 1,
               "team": "Campos Racing",
               "nationality": "ES",
-              "points": 370,
-              "champion": true
+              "points": 380,
+              "champion": false
             },
             {
               "pos": 2,
               "team": "Rodin Motorsport",
               "nationality": "NZ",
-              "points": 337,
+              "points": 341,
               "champion": false
             },
             {
               "pos": 3,
               "team": "Invicta Racing",
               "nationality": "GB",
-              "points": 309,
+              "points": 314,
               "champion": false
             },
             {
               "pos": 4,
               "team": "MP Motorsport",
               "nationality": "NL",
-              "points": 230,
+              "points": 239,
               "champion": false
             },
             {
               "pos": 5,
               "team": "DAMS Lucas Oil",
               "nationality": "FR",
-              "points": 174,
+              "points": 184,
               "champion": false
             },
             {
@@ -18535,6 +18781,620 @@
               "team": "Van Amersfoort Racing",
               "nationality": "NL",
               "points": 62,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "team": "Prema Racing",
+              "nationality": "IT",
+              "points": 51,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "team": "AIX Racing",
+              "nationality": "AE",
+              "points": 38,
+              "champion": false
+            }
+          ]
+        },
+        "FEATURE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alex Dunne",
+              "number": 15,
+              "nationality": null,
+              "team": "Rodin Motorsport",
+              "team_nationality": "NZ",
+              "points": 19,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 2,
+              "driver": "Dino Beganovic",
+              "number": 7,
+              "nationality": "SE",
+              "team": "DAMS Lucas Oil",
+              "team_nationality": "FR",
+              "points": 14,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 3,
+              "driver": "John Bennett",
+              "number": 25,
+              "nationality": "GB",
+              "team": "Trident",
+              "team_nationality": "IT",
+              "points": 12,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 4,
+              "driver": "Laurens van Hoepen",
+              "number": 24,
+              "nationality": "NL",
+              "team": "Trident",
+              "team_nationality": "IT",
+              "points": 10,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 5,
+              "driver": "Noel León",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Campos Racing",
+              "team_nationality": "ES",
+              "points": 8,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 6,
+              "driver": "Tasanapol Inthraphuvasak",
+              "number": 17,
+              "nationality": "TH",
+              "team": "ART Grand Prix",
+              "team_nationality": "FR",
+              "points": 6,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 7,
+              "driver": "Ritomo Miyata",
+              "number": 3,
+              "nationality": "JP",
+              "team": "Hitech",
+              "team_nationality": "GB",
+              "points": 4,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Montoya",
+              "number": 8,
+              "nationality": "CO",
+              "team": "DAMS Lucas Oil",
+              "team_nationality": "FR",
+              "points": 3,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 9,
+              "driver": "Freddie Slater",
+              "number": 1,
+              "nationality": "GB",
+              "team": "Invicta Racing",
+              "team_nationality": "GB",
+              "points": 5,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 10,
+              "driver": "Rafael Villagómez",
+              "number": 23,
+              "nationality": "MX",
+              "team": "Van Amersfoort Racing",
+              "team_nationality": "NL",
+              "points": 1,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 11,
+              "driver": "Martinius Stenshorne",
+              "number": 14,
+              "nationality": "NO",
+              "team": "Rodin Motorsport",
+              "team_nationality": "NZ",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 12,
+              "driver": "Joshua Dürksen",
+              "number": 2,
+              "nationality": "PY",
+              "team": "Invicta Racing",
+              "team_nationality": "GB",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 13,
+              "driver": "Gabriele Minì",
+              "number": 9,
+              "nationality": "IT",
+              "team": "MP Motorsport",
+              "team_nationality": "NL",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 14,
+              "driver": "Nicola Lacorte",
+              "number": 11,
+              "nationality": "IT",
+              "team": "Prema Racing",
+              "team_nationality": "IT",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 15,
+              "driver": "Emerson Fittipaldi Jr.",
+              "number": 20,
+              "nationality": "BR",
+              "team": "AIX Racing",
+              "team_nationality": "AE",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 16,
+              "driver": "Nico Pino",
+              "number": 21,
+              "nationality": "GB",
+              "team": "AIX Racing",
+              "team_nationality": "AE",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 17,
+              "driver": "Roman Bilinski",
+              "number": 4,
+              "nationality": "PL",
+              "team": "Hitech",
+              "team_nationality": "GB",
+              "points": 0,
+              "status": "finished",
+              "time": null
+            },
+            {
+              "pos": 18,
+              "driver": "Nikola Tsolov",
+              "number": 6,
+              "nationality": "BG",
+              "team": "Campos Racing",
+              "team_nationality": "ES",
+              "points": 0,
+              "status": "DNF",
+              "time": null
+            },
+            {
+              "pos": 19,
+              "driver": "Oliver Goethe",
+              "number": 10,
+              "nationality": "DE",
+              "team": "MP Motorsport",
+              "team_nationality": "NL",
+              "points": 0,
+              "status": "DNF",
+              "time": null
+            },
+            {
+              "pos": 20,
+              "driver": "Mari Boya",
+              "number": 12,
+              "nationality": "ES",
+              "team": "Prema Racing",
+              "team_nationality": "IT",
+              "points": 0,
+              "status": "DNF",
+              "time": null
+            },
+            {
+              "pos": 21,
+              "driver": "Ugo Ugochukwu",
+              "number": 22,
+              "nationality": "US",
+              "team": "Van Amersfoort Racing",
+              "team_nationality": "NL",
+              "points": 0,
+              "status": "DSQ",
+              "time": null
+            },
+            {
+              "pos": 22,
+              "driver": "Tuukka Taponen",
+              "number": 16,
+              "nationality": "FI",
+              "team": "ART Grand Prix",
+              "team_nationality": "FR",
+              "points": 0,
+              "status": "DNF",
+              "time": null
+            }
+          ],
+          "fastest_lap": {
+            "driver": "G. Minì",
+            "time": null,
+            "point": true,
+            "point_note": null
+          },
+          "source": "matrix",
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Alex Dunne",
+              "number": 15,
+              "nationality": null,
+              "team": "Rodin Motorsport",
+              "team_nationality": "NZ",
+              "points": 242,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Nikola Tsolov",
+              "number": 6,
+              "nationality": "BG",
+              "team": "Campos Racing",
+              "team_nationality": "ES",
+              "points": 220,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Rafael Câmara",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Invicta Racing",
+              "team_nationality": "GB",
+              "points": 207,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Gabriele Minì",
+              "number": 9,
+              "nationality": "IT",
+              "team": "MP Motorsport",
+              "team_nationality": "NL",
+              "points": 183,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Noel León",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Campos Racing",
+              "team_nationality": "ES",
+              "points": 168,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Dino Beganovic",
+              "number": 7,
+              "nationality": "SE",
+              "team": "DAMS Lucas Oil",
+              "team_nationality": "FR",
+              "points": 161,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Martinius Stenshorne",
+              "number": 14,
+              "nationality": "NO",
+              "team": "Rodin Motorsport",
+              "team_nationality": "NZ",
+              "points": 118,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Laurens van Hoepen",
+              "number": 24,
+              "nationality": "NL",
+              "team": "Trident",
+              "team_nationality": "IT",
+              "points": 106,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Joshua Dürksen",
+              "number": 2,
+              "nationality": "PY",
+              "team": "Invicta Racing",
+              "team_nationality": "GB",
+              "points": 105,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Kush Maini",
+              "number": 16,
+              "nationality": "IN",
+              "team": "ART Grand Prix",
+              "team_nationality": "FR",
+              "points": 94,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Ritomo Miyata",
+              "number": 3,
+              "nationality": "JP",
+              "team": "Hitech",
+              "team_nationality": "GB",
+              "points": 86,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Tasanapol Inthraphuvasak",
+              "number": 17,
+              "nationality": "TH",
+              "team": "ART Grand Prix",
+              "team_nationality": "FR",
+              "points": 77,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Oliver Goethe",
+              "number": 10,
+              "nationality": "DE",
+              "team": "MP Motorsport",
+              "team_nationality": "NL",
+              "points": 56,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "John Bennett",
+              "number": 25,
+              "nationality": "GB",
+              "team": "Trident",
+              "team_nationality": "IT",
+              "points": 50,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Rafael Villagómez",
+              "number": 23,
+              "nationality": "MX",
+              "team": "Van Amersfoort Racing",
+              "team_nationality": "NL",
+              "points": 44,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Roman Bilinski",
+              "number": 4,
+              "nationality": "PL",
+              "team": "Hitech",
+              "team_nationality": "GB",
+              "points": 36,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "Sebastián Montoya",
+              "number": 8,
+              "nationality": "CO",
+              "team": "DAMS Lucas Oil",
+              "team_nationality": "FR",
+              "points": 34,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Emerson Fittipaldi Jr.",
+              "number": 20,
+              "nationality": "BR",
+              "team": "AIX Racing",
+              "team_nationality": "AE",
+              "points": 28,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Colton Herta",
+              "number": 4,
+              "nationality": "US",
+              "team": "Hitech",
+              "team_nationality": "GB",
+              "points": 26,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "Mari Boya",
+              "number": 12,
+              "nationality": "ES",
+              "team": "Prema Racing",
+              "team_nationality": "IT",
+              "points": 21,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Nico Varrone",
+              "number": 22,
+              "nationality": "AR",
+              "team": "Van Amersfoort Racing",
+              "team_nationality": "NL",
+              "points": 15,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "Cian Shields",
+              "number": 21,
+              "nationality": "GB",
+              "team": "AIX Racing",
+              "team_nationality": "AE",
+              "points": 10,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Freddie Slater",
+              "number": 1,
+              "nationality": "GB",
+              "team": "Invicta Racing",
+              "team_nationality": "GB",
+              "points": 7,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Hiyu Yamakoshi",
+              "number": 22,
+              "nationality": "JP",
+              "team": "Van Amersfoort Racing",
+              "team_nationality": "NL",
+              "points": 2,
+              "champion": false
+            },
+            {
+              "pos": 25,
+              "driver": "Ugo Ugochukwu",
+              "number": 22,
+              "nationality": "US",
+              "team": "Van Amersfoort Racing",
+              "team_nationality": "NL",
+              "points": 2,
+              "champion": false
+            },
+            {
+              "pos": 26,
+              "driver": "Nico Pino",
+              "number": 21,
+              "nationality": "GB",
+              "team": "AIX Racing",
+              "team_nationality": "AE",
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Nicola Lacorte",
+              "number": 11,
+              "nationality": "IT",
+              "team": "Prema Racing",
+              "team_nationality": "IT",
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 28,
+              "driver": "Tuukka Taponen",
+              "number": 16,
+              "nationality": "FI",
+              "team": "ART Grand Prix",
+              "team_nationality": "FR",
+              "points": 0,
+              "champion": false
+            }
+          ],
+          "standings_teams": [
+            {
+              "pos": 1,
+              "team": "Campos Racing",
+              "nationality": "ES",
+              "points": 388,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "team": "Rodin Motorsport",
+              "nationality": "NZ",
+              "points": 360,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "team": "Invicta Racing",
+              "nationality": "GB",
+              "points": 319,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "team": "MP Motorsport",
+              "nationality": "NL",
+              "points": 239,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "team": "DAMS Lucas Oil",
+              "nationality": "FR",
+              "points": 201,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "team": "ART Grand Prix",
+              "nationality": "FR",
+              "points": 171,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "team": "Trident",
+              "nationality": "IT",
+              "points": 156,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "team": "Hitech",
+              "nationality": "GB",
+              "points": 112,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "team": "Van Amersfoort Racing",
+              "nationality": "NL",
+              "points": 63,
               "champion": false
             },
             {
