@@ -18,7 +18,7 @@ Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: 
 Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: yes | Country: SA | Official: Saudi Arabian Grand Prix
 2024-03-07 09:55 UTC | Practice
 2024-03-07 15:00 UTC | Qualifying
-2024-03-08 TBD | Sprint
+2024-03-08 15:10 UTC | Sprint
 2024-03-09 13:25 UTC | Feature Race | Winner: Enzo Fittipaldi | Team: Van Amersfoort Racing
 
 Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
@@ -48,8 +48,8 @@ Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Spri
 Round 7 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
 2024-06-28 08:05 UTC | Practice
 2024-06-28 12:55 UTC | Qualifying
-2024-06-29 TBD | Sprint
-2024-06-30 TBD | Feature Race | Winner: Gabriel Bortoleto | Team: Invicta Racing
+2024-06-29 11:30 UTC | Sprint
+2024-06-30 08:00 UTC | Feature Race | Winner: Gabriel Bortoleto | Team: Invicta Racing
 
 Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2024-07-05 09:00 UTC | Practice
@@ -66,29 +66,29 @@ Round 9 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country
 Round 10 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2024-07-26 09:00 UTC | Practice
 2024-07-26 14:00 UTC | Qualifying
-2024-07-27 TBD | Sprint
-2024-07-28 TBD | Feature Race | Winner: Isack Hadjar | Team: Campos Racing
+2024-07-27 16:15 UTC | Sprint
+2024-07-28 08:00 UTC | Feature Race | Winner: Isack Hadjar | Team: Campos Racing
 
 Round 11 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2024-08-30 09:00 UTC | Practice
 2024-08-30 14:00 UTC | Qualifying
-2024-08-31 TBD | Sprint
-2024-09-01 TBD | Feature Race | Winner: Gabriel Bortoleto | Team: Invicta Racing
+2024-08-31 12:15 UTC | Sprint
+2024-09-01 08:05 UTC | Feature Race | Winner: Gabriel Bortoleto | Team: Invicta Racing
 
 Round 12 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
 2024-09-13 07:00 UTC | Practice
 2024-09-13 11:00 UTC | Qualifying
-2024-09-14 TBD | Sprint
-2024-09-15 TBD | Feature Race | Winner: Richard Verschoor | Team: Trident Racing
+2024-09-14 10:15 UTC | Sprint
+2024-09-15 07:35 UTC | Feature Race | Winner: Richard Verschoor | Team: Trident Racing
 
 Round 13 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes | Country: QA | Official: Qatar Grand Prix
 2024-11-29 11:05 UTC | Practice
 2024-11-29 16:10 UTC | Qualifying
-2024-11-30 TBD | Sprint
-2024-12-01 TBD | Feature Race | Winner: Paul Aron | Team: Hitech Pulse-Eight
+2024-11-30 16:20 UTC | Sprint
+2024-12-01 12:20 UTC | Feature Race | Winner: Paul Aron | Team: Hitech Pulse-Eight
 
 Round 14 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2024-12-06 07:05 UTC | Practice
 2024-12-06 11:00 UTC | Qualifying
-2024-12-07 TBD | Sprint
-2024-12-08 TBD | Feature Race | Winner: Joshua Dürksen | Team: AIX Racing
+2024-12-07 12:15 UTC | Sprint
+2024-12-08 09:25 UTC | Feature Race | Winner: Joshua Dürksen | Team: AIX Racing

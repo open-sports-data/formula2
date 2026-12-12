@@ -601,13 +601,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-12-05",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-12-06",
-          "time": null,
+          "time": "09:15",
           "result": {
             "winner": "Alex Dunne",
             "team": "Rodin Motorsport"

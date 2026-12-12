@@ -93,5 +93,5 @@ Round 13 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: ye
 Round 14 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2026-12-04 07:05 UTC | Practice
 2026-12-04 11:00 UTC | Qualifying
-2026-12-05 TBD | Sprint
-2026-12-06 TBD | Feature Race | Winner: Alex Dunne | Team: Rodin Motorsport
+2026-12-05 12:15 UTC | Sprint
+2026-12-06 09:15 UTC | Feature Race | Winner: Alex Dunne | Team: Rodin Motorsport

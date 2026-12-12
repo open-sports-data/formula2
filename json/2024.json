@@ -69,7 +69,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2024-03-08",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "RACE",
@@ -284,13 +284,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2024-06-29",
-          "time": null
+          "time": "11:30"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2024-06-30",
-          "time": null,
+          "time": "08:00",
           "result": {
             "winner": "Gabriel Bortoleto",
             "team": "Invicta Racing"
@@ -413,13 +413,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2024-07-27",
-          "time": null
+          "time": "16:15"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2024-07-28",
-          "time": null,
+          "time": "08:00",
           "result": {
             "winner": "Isack Hadjar",
             "team": "Campos Racing"
@@ -456,13 +456,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2024-08-31",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2024-09-01",
-          "time": null,
+          "time": "08:05",
           "result": {
             "winner": "Gabriel Bortoleto",
             "team": "Invicta Racing"
@@ -499,13 +499,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2024-09-14",
-          "time": null
+          "time": "10:15"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2024-09-15",
-          "time": null,
+          "time": "07:35",
           "result": {
             "winner": "Richard Verschoor",
             "team": "Trident Racing"
@@ -542,13 +542,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2024-11-30",
-          "time": null
+          "time": "16:20"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2024-12-01",
-          "time": null,
+          "time": "12:20",
           "result": {
             "winner": "Paul Aron",
             "team": "Hitech Pulse-Eight"
@@ -585,13 +585,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2024-12-07",
-          "time": null
+          "time": "12:15"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2024-12-08",
-          "time": null,
+          "time": "09:25",
           "result": {
             "winner": "Joshua Dürksen",
             "team": "AIX Racing"
