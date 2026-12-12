@@ -11,73 +11,73 @@
 # Note: Baku (round 12) ran a split format: one Sprint, two Feature races (Feature Race 1 on Friday, Feature Race 2 on Saturday) and two qualifying sessions, after the round was moved forward a day. The round result is the winner of Feature Race 2.
 
 Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
-2026-03-06 TBD | Practice
+2026-03-05 23:00 UTC | Practice
 2026-03-06 03:55 UTC | Qualifying
 2026-03-07 03:10 UTC | Sprint
 2026-03-08 00:25 UTC | Feature Race | Winner: Nikola Tsolov | Team: Campos Racing
 
 Round 2 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: yes | Country: US | Official: Miami Grand Prix
-2026-05-01 TBD | Practice
+2026-05-01 13:30 UTC | Practice
 2026-05-01 18:30 UTC | Qualifying
 2026-05-02 14:00 UTC | Sprint
 2026-05-03 13:25 UTC | Feature Race | Winner: Gabriele Minì | Team: MP Motorsport
 
 Round 3 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: yes | Country: CA | Official: Canadian Grand Prix
-2026-05-22 TBD | Practice
+2026-05-22 14:05 UTC | Practice
 2026-05-22 18:00 UTC | Qualifying
 2026-05-23 18:10 UTC | Sprint
 2026-05-24 16:05 UTC | Feature Race | Winner: Martinius Stenshorne | Team: Rodin Motorsport
 
 Round 4 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
-2026-06-04 TBD | Practice
-2026-06-05 TBD | Qualifying
+2026-06-04 13:00 UTC | Practice
+2026-06-05 13:10 UTC | Qualifying
 2026-06-06 12:15 UTC | Sprint
 2026-06-07 07:25 UTC | Feature Race | Winner: Nikola Tsolov | Team: Campos Racing
 
 Round 5 | Barcelona-Catalunya Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Barcelona-Catalunya Grand Prix
-2026-06-12 TBD | Practice
+2026-06-12 09:05 UTC | Practice
 2026-06-12 13:55 UTC | Qualifying
 2026-06-13 12:15 UTC | Sprint
 2026-06-14 09:25 UTC | Feature Race | Winner: Rafael Câmara | Team: Invicta Racing
 
 Round 6 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
-2026-06-26 TBD | Practice
+2026-06-26 09:05 UTC | Practice
 2026-06-26 13:55 UTC | Qualifying
 2026-06-27 12:15 UTC | Sprint
 2026-06-28 08:10 UTC | Feature Race | Winner: Nikola Tsolov | Team: Campos Racing
 
 Round 7 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2026-07-03 TBD | Practice
+2026-07-03 09:00 UTC | Practice
 2026-07-03 13:55 UTC | Qualifying
 2026-07-04 12:45 UTC | Sprint
 2026-07-05 10:15 UTC | Feature Race | Winner: Nikola Tsolov | Team: Campos Racing
 
 Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2026-07-17 TBD | Practice
+2026-07-17 09:05 UTC | Practice
 2026-07-17 14:00 UTC | Qualifying
 2026-07-18 12:15 UTC | Sprint
 2026-07-19 08:00 UTC | Feature Race | Winner: Rafael Câmara | Team: Invicta Racing
 
 Round 9 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2026-07-24 TBD | Practice
+2026-07-24 09:05 UTC | Practice
 2026-07-24 14:05 UTC | Qualifying
 2026-07-25 12:15 UTC | Sprint
 2026-07-26 09:25 UTC | Feature Race | Winner: Noel León | Team: Campos Racing
 
 Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
-2026-09-04 TBD | Practice
+2026-09-04 08:00 UTC | Practice
 2026-09-04 12:55 UTC | Qualifying
 2026-09-05 12:15 UTC | Sprint
 2026-09-06 07:45 UTC | Feature Race | Winner: Joshua Dürksen | Team: Invicta Racing
 
 Round 11 | Spanish Grand Prix | Madring | Madrid | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2026-09-11 TBD | Practice
+2026-09-11 09:05 UTC | Practice
 2026-09-11 13:00 UTC | Qualifying
 2026-09-12 12:15 UTC | Sprint
 2026-09-13 09:25 UTC | Feature Race | Winner: Dino Beganovic | Team: DAMS
 
 Round 12 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
-2026-09-24 TBD | Practice
+2026-09-24 06:00 UTC | Practice
 2026-09-24 10:15 UTC | Qualifying 1
 2026-09-24 10:30 UTC | Qualifying 2
 2026-09-25 04:15 UTC | Sprint
@@ -85,13 +85,13 @@ Round 12 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Coun
 2026-09-26 07:00 UTC | Feature Race 2 | Winner: Rafael Câmara | Team: Invicta Racing
 
 Round 13 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes | Country: QA | Official: Qatar Grand Prix
-2026-11-27 TBD | Practice
+2026-11-27 11:00 UTC | Practice
 2026-11-27 15:00 UTC | Qualifying
 2026-11-28 16:15 UTC | Sprint
 2026-11-29 12:00 UTC | Feature Race | Winner: Alex Dunne | Team: Rodin Motorsport
 
 Round 14 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
-2026-12-04 TBD | Practice
-2026-12-04 TBD | Qualifying
+2026-12-04 07:05 UTC | Practice
+2026-12-04 11:00 UTC | Qualifying
 2026-12-05 TBD | Sprint
 2026-12-06 TBD | Feature Race | Winner: Alex Dunne | Team: Rodin Motorsport

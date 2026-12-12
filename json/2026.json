@@ -13,8 +13,8 @@
         {
           "session": "P",
           "display": "Practice",
-          "date": "2026-03-06",
-          "time": null
+          "date": "2026-03-05",
+          "time": "23:00"
         },
         {
           "session": "Q",
@@ -57,7 +57,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-05-01",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "Q",
@@ -100,7 +100,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-05-22",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "Q",
@@ -143,13 +143,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-06-04",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2026-06-05",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "SPRINT",
@@ -186,7 +186,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-06-12",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -229,7 +229,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-06-26",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -272,7 +272,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-07-03",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "Q",
@@ -315,7 +315,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-07-17",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -358,7 +358,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-07-24",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -401,7 +401,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-09-04",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "Q",
@@ -444,7 +444,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-09-11",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -487,7 +487,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-09-24",
-          "time": null
+          "time": "06:00"
         },
         {
           "session": "Q1",
@@ -546,7 +546,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-11-27",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "Q",
@@ -589,13 +589,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-12-04",
-          "time": null
+          "time": "07:05"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2026-12-04",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "SPRINT",

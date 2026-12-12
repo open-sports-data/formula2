@@ -14,7 +14,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-02-29",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -57,7 +57,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-03-07",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q",
@@ -99,8 +99,8 @@
         {
           "session": "P",
           "display": "Practice",
-          "date": "2024-03-22",
-          "time": null
+          "date": "2024-03-21",
+          "time": "23:00"
         },
         {
           "session": "Q",
@@ -143,7 +143,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-05-17",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -186,13 +186,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-05-23",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2024-05-24",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "SPRINT",
@@ -229,7 +229,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-06-21",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -272,13 +272,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-06-28",
-          "time": null
+          "time": "08:05"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2024-06-28",
-          "time": null
+          "time": "12:55"
         },
         {
           "session": "SPRINT",
@@ -315,7 +315,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-07-05",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "Q",
@@ -358,7 +358,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-07-19",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "Q",
@@ -401,13 +401,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-07-26",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2024-07-26",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "SPRINT",
@@ -444,13 +444,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-08-30",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2024-08-30",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "SPRINT",
@@ -487,13 +487,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-09-13",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2024-09-13",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "SPRINT",
@@ -530,13 +530,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-11-29",
-          "time": null
+          "time": "11:05"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2024-11-29",
-          "time": null
+          "time": "16:10"
         },
         {
           "session": "SPRINT",
@@ -573,13 +573,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2024-12-06",
-          "time": null
+          "time": "07:05"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2024-12-06",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "SPRINT",

@@ -10,85 +10,85 @@
 # Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
-2024-02-29 TBD | Practice
+2024-02-29 09:05 UTC | Practice
 2024-02-29 13:55 UTC | Qualifying
 2024-03-01 14:15 UTC | Sprint
 2024-03-02 10:30 UTC | Feature Race | Winner: Zane Maloney | Team: Rodin Motorsport
 
 Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: yes | Country: SA | Official: Saudi Arabian Grand Prix
-2024-03-07 TBD | Practice
+2024-03-07 09:55 UTC | Practice
 2024-03-07 15:00 UTC | Qualifying
 2024-03-08 TBD | Sprint
 2024-03-09 13:25 UTC | Feature Race | Winner: Enzo Fittipaldi | Team: Van Amersfoort Racing
 
 Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
-2024-03-22 TBD | Practice
+2024-03-21 23:00 UTC | Practice
 2024-03-22 06:30 UTC | Qualifying
 2024-03-23 03:15 UTC | Sprint
 2024-03-24 00:35 UTC | Feature Race | Winner: Isack Hadjar | Team: Campos Racing
 
 Round 4 | Emilia Romagna Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: yes | Country: IT | Official: Emilia Romagna Grand Prix
-2024-05-17 TBD | Practice
+2024-05-17 09:05 UTC | Practice
 2024-05-17 14:00 UTC | Qualifying
 2024-05-18 12:15 UTC | Sprint
 2024-05-19 08:00 UTC | Feature Race | Winner: Isack Hadjar | Team: Campos Racing
 
 Round 5 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
-2024-05-23 TBD | Practice
-2024-05-24 TBD | Qualifying
+2024-05-23 13:00 UTC | Practice
+2024-05-24 13:10 UTC | Qualifying
 2024-05-25 12:15 UTC | Sprint
 2024-05-26 07:40 UTC | Feature Race | Winner: Zak O'Sullivan | Team: ART Grand Prix
 
 Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2024-06-21 TBD | Practice
+2024-06-21 09:05 UTC | Practice
 2024-06-21 13:55 UTC | Qualifying
 2024-06-22 12:15 UTC | Sprint
 2024-06-23 09:35 UTC | Feature Race | Winner: Jak Crawford | Team: DAMS
 
 Round 7 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
-2024-06-28 TBD | Practice
-2024-06-28 TBD | Qualifying
+2024-06-28 08:05 UTC | Practice
+2024-06-28 12:55 UTC | Qualifying
 2024-06-29 TBD | Sprint
 2024-06-30 TBD | Feature Race | Winner: Gabriel Bortoleto | Team: Invicta Racing
 
 Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2024-07-05 TBD | Practice
+2024-07-05 09:00 UTC | Practice
 2024-07-05 14:00 UTC | Qualifying
 2024-07-06 12:15 UTC | Sprint
 2024-07-07 08:55 UTC | Feature Race | Winner: Isack Hadjar | Team: Campos Racing
 
 Round 9 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2024-07-19 TBD | Practice
+2024-07-19 09:05 UTC | Practice
 2024-07-19 14:00 UTC | Qualifying
 2024-07-20 12:15 UTC | Sprint
 2024-07-21 08:05 UTC | Feature Race | Winner: Andrea Kimi Antonelli | Team: Prema Racing
 
 Round 10 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2024-07-26 TBD | Practice
-2024-07-26 TBD | Qualifying
+2024-07-26 09:00 UTC | Practice
+2024-07-26 14:00 UTC | Qualifying
 2024-07-27 TBD | Sprint
 2024-07-28 TBD | Feature Race | Winner: Isack Hadjar | Team: Campos Racing
 
 Round 11 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
-2024-08-30 TBD | Practice
-2024-08-30 TBD | Qualifying
+2024-08-30 09:00 UTC | Practice
+2024-08-30 14:00 UTC | Qualifying
 2024-08-31 TBD | Sprint
 2024-09-01 TBD | Feature Race | Winner: Gabriel Bortoleto | Team: Invicta Racing
 
 Round 12 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
-2024-09-13 TBD | Practice
-2024-09-13 TBD | Qualifying
+2024-09-13 07:00 UTC | Practice
+2024-09-13 11:00 UTC | Qualifying
 2024-09-14 TBD | Sprint
 2024-09-15 TBD | Feature Race | Winner: Richard Verschoor | Team: Trident Racing
 
 Round 13 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes | Country: QA | Official: Qatar Grand Prix
-2024-11-29 TBD | Practice
-2024-11-29 TBD | Qualifying
+2024-11-29 11:05 UTC | Practice
+2024-11-29 16:10 UTC | Qualifying
 2024-11-30 TBD | Sprint
 2024-12-01 TBD | Feature Race | Winner: Paul Aron | Team: Hitech Pulse-Eight
 
 Round 14 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
-2024-12-06 TBD | Practice
-2024-12-06 TBD | Qualifying
+2024-12-06 07:05 UTC | Practice
+2024-12-06 11:00 UTC | Qualifying
 2024-12-07 TBD | Sprint
 2024-12-08 TBD | Feature Race | Winner: Joshua Dürksen | Team: AIX Racing

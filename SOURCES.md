@@ -193,3 +193,68 @@ Dhabi).
   and 881 TBD.
 - 251 Feature race winners recorded (2005–2026, excluding Spa
   2019, Melbourne 2025 and Yas Island 2026, which have none).
+
+## Practice/Qualifying time sources 2024-2026 (per session)
+
+Practice/Qualifying start times are scheduled times from official
+timetables/previews (facts compiled under CC0; Marc approved
+12 Dec 2026, Belgium-dates model). One citation per session:
+
+| Season | Round | GP | Session | Local | UTC | Source |
+|---|---|---|---|---|---|---|
+| 2024 | 1 | Bahrain Grand Prix | Practice | 2024-02-29 12:05 +03:00 | 2024-02-29T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Sakhir%20Event%20-%20VISA%20-%20F3%20Sakhir%202024_0.pdf) |
+| 2024 | 2 | Saudi Arabian Grand Prix | Practice | 2024-03-07 12:55 +03:00 | 2024-03-07T09:55:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Jeddah%20Event%20-%20VISA%20-%20F2%20Jeddah%202024.pdf) |
+| 2024 | 3 | Australian Grand Prix | Practice | 2024-03-22 10:00 +11:00 | 2024-03-21T23:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Melbourne%20Event%20-%20VISA%20-%20F3%20Melbourne%20Event%202024.pdf) |
+| 2024 | 4 | Emilia Romagna Grand Prix | Practice | 2024-05-17 11:05 +02:00 | 2024-05-17T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Imola%20Event%20-%20VISA%20-%20F3%20Imola%202024.pdf) |
+| 2024 | 5 | Monaco Grand Prix | Practice | 2024-05-23 15:00 +02:00 | 2024-05-23T13:00:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Event%20-%20Monaco%20Timetable%20V3_0.pdf) |
+| 2024 | 5 | Monaco Grand Prix | Qualifying | 2024-05-24 15:10 +02:00 | 2024-05-24T13:10:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Monaco%20Event%20-%20Monaco%20Timetable%20V3_0.pdf) |
+| 2024 | 6 | Spanish Grand Prix | Practice | 2024-06-21 11:05 +02:00 | 2024-06-21T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Barcelona%20Event%20-%20VISA%20-%20F3%20Barcelona%20Event%202024.pdf) |
+| 2024 | 7 | Austrian Grand Prix | Practice | 2024-06-28 10:05 +02:00 | 2024-06-28T08:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Spielberg%20Event%20-%20VISA%20-%20F3%20Spielberg%20Event%202024.pdf) |
+| 2024 | 7 | Austrian Grand Prix | Qualifying | 2024-06-28 14:55 +02:00 | 2024-06-28T12:55:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Spielberg%20Event%20-%20VISA%20-%20F3%20Spielberg%20Event%202024.pdf) |
+| 2024 | 8 | British Grand Prix | Practice | 2024-07-05 10:00 +01:00 | 2024-07-05T09:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Silverstone%20Event%20-%20VISA%20-%20F3%20Silverstone%202024.pdf) |
+| 2024 | 9 | Hungarian Grand Prix | Practice | 2024-07-19 11:05 +02:00 | 2024-07-19T09:05:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Budapest%20Event%20-%20Budapest%20Timetable%20V2.pdf) |
+| 2024 | 10 | Belgian Grand Prix | Practice | 2024-07-26 11:00 +02:00 | 2024-07-26T09:00:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Spa%20Francorchamps%20Event%20-%20Spa%20Francorchamps%20Timetable%20V3.pdf) |
+| 2024 | 10 | Belgian Grand Prix | Qualifying | 2024-07-26 16:00 +02:00 | 2024-07-26T14:00:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Spa%20Francorchamps%20Event%20-%20Spa%20Francorchamps%20Timetable%20V3.pdf) |
+| 2024 | 11 | Italian Grand Prix | Practice | 2024-08-30 11:00 +02:00 | 2024-08-30T09:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Monza%20Event%20-%20VISA%20-%20F3%20Monza%202024.pdf) |
+| 2024 | 11 | Italian Grand Prix | Qualifying | 2024-08-30 16:00 +02:00 | 2024-08-30T14:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Monza%20Event%20-%20VISA%20-%20F3%20Monza%202024.pdf) |
+| 2024 | 12 | Azerbaijan Grand Prix | Practice | 2024-09-13 11:00 +04:00 | 2024-09-13T07:00:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Baku%20Event%20-%20TIMETABLE%20V3.pdf) |
+| 2024 | 12 | Azerbaijan Grand Prix | Qualifying | 2024-09-13 15:00 +04:00 | 2024-09-13T11:00:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Baku%20Event%20-%20TIMETABLE%20V3.pdf) |
+| 2024 | 13 | Qatar Grand Prix | Practice | 2024-11-29 14:05 +03:00 | 2024-11-29T11:05:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Doha%20Event%20-%20TIMETABLE%20V3%20-%20updated.pdf) |
+| 2024 | 13 | Qatar Grand Prix | Qualifying | 2024-11-29 19:10 +03:00 | 2024-11-29T16:10:00Z | [fia_timetable_pdf](https://www.fia.com/sites/default/files/decision-document/2024%20Doha%20Event%20-%20TIMETABLE%20V3%20-%20updated.pdf) |
+| 2024 | 14 | Abu Dhabi Grand Prix | Practice | 2024-12-06 11:05 +04:00 | 2024-12-06T07:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Yas%20Marina%20Event%20-%20VISA%20-%20F2%20Yas%20Marina%202024.pdf) |
+| 2024 | 14 | Abu Dhabi Grand Prix | Qualifying | 2024-12-06 15:00 +04:00 | 2024-12-06T11:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/sites/default/files/decision-document/2024%20Yas%20Marina%20Event%20-%20VISA%20-%20F2%20Yas%20Marina%202024.pdf) |
+| 2025 | 1 | Australian Grand Prix | Practice | 2025-03-14 10:00 +11:00 | 2025-03-13T23:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v3_-_updated_-_melbourne_2025.pdf) |
+| 2025 | 1 | Australian Grand Prix | Qualifying | 2025-03-14 17:30 +11:00 | 2025-03-14T06:30:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_melbourne_event_-_timetable_v3_-_updated_-_melbourne_2025.pdf) |
+| 2025 | 2 | Bahrain Grand Prix | Practice | 2025-04-11 12:05 +03:00 | 2025-04-11T09:05:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf) |
+| 2025 | 2 | Bahrain Grand Prix | Qualifying | 2025-04-11 16:55 +03:00 | 2025-04-11T13:55:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_timetable_v4_-_update_for_friday_night_only_0.pdf) |
+| 2025 | 3 | Saudi Arabian Grand Prix | Practice | 2025-04-18 12:45 +03:00 | 2025-04-18T09:45:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_jeddah_event_-_timetable_v5.pdf) |
+| 2025 | 3 | Saudi Arabian Grand Prix | Qualifying | 2025-04-18 18:00 +03:00 | 2025-04-18T15:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_jeddah_event_-_timetable_v5.pdf) |
+| 2025 | 4 | Emilia Romagna Grand Prix | Practice | 2025-05-16 11:05 +02:00 | 2025-05-16T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf) |
+| 2025 | 4 | Emilia Romagna Grand Prix | Qualifying | 2025-05-16 16:00 +02:00 | 2025-05-16T14:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2025_imola_event_-_visa_-_f3_imola_event_2025.pdf) |
+| 2025 | 5 | Monaco Grand Prix | Practice | 2025-05-22 15:00 +02:00 | 2025-05-22T13:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_monaco_event_-_timetable_v3_-_monaco_2025_0.pdf) |
+| 2025 | 5 | Monaco Grand Prix | Qualifying | 2025-05-23 15:10 +02:00 | 2025-05-23T13:10:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_monaco_event_-_timetable_v3_-_monaco_2025_0.pdf) |
+| 2025 | 6 | Spanish Grand Prix | Practice | 2025-05-30 11:05 +02:00 | 2025-05-30T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2025_barcelona_event_-_visa_-_f3_barcelona_event_2025.pdf) |
+| 2025 | 7 | Austrian Grand Prix | Practice | 2025-06-27 11:05 +02:00 | 2025-06-27T09:05:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_spielberg_event_-_timetable_v3_0.pdf) |
+| 2025 | 8 | British Grand Prix | Practice | 2025-07-04 10:00 +01:00 | 2025-07-04T09:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_silverstone_event_-_timetable_v4_-_silverstone_2025.pdf) |
+| 2025 | 9 | Belgian Grand Prix | Practice | 2025-07-25 10:10 +02:00 | 2025-07-25T08:10:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_spa_francorchamps_event_-_timetable_v5_-_spa_francorchamps_2025.pdf) |
+| 2025 | 10 | Hungarian Grand Prix | Practice | 2025-08-01 11:05 +02:00 | 2025-08-01T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2025_budapest_event_-_visa_-_f3_budapest_2025.pdf) |
+| 2025 | 11 | Italian Grand Prix | Practice | 2025-09-05 11:00 +02:00 | 2025-09-05T09:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_monza_event_-_timetable_v2_-_monza_2025.pdf) |
+| 2025 | 12 | Azerbaijan Grand Prix | Practice | 2025-09-19 10:00 +04:00 | 2025-09-19T06:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_baku_event_-_timetable_v4_-_baku.pdf) |
+| 2025 | 13 | Qatar Grand Prix | Practice | 2025-11-28 14:05 +03:00 | 2025-11-28T11:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2025_lusail_event_-_visa_-_f2_qatar_2025.pdf) |
+| 2025 | 14 | Abu Dhabi Grand Prix | Practice | 2025-12-05 11:05 +04:00 | 2025-12-05T07:05:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2025_yas_marina_event_-_timetable_v4.pdf) |
+| 2026 | 1 | Australian Grand Prix | Practice | 2026-03-06 10:00 +11:00 | 2026-03-05T23:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_timetable_v3_-_melbourne_2026.pdf) |
+| 2026 | 2 | Miami Grand Prix | Practice | 2026-05-01 09:30 -04:00 | 2026-05-01T13:30:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_miami_event_-_visa_-_f2_miami_2026.pdf) |
+| 2026 | 3 | Canadian Grand Prix | Practice | 2026-05-22 10:05 -04:00 | 2026-05-22T14:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_montreal_event_-_visa_-_f2_montreal_2026.pdf) |
+| 2026 | 4 | Monaco Grand Prix | Practice | 2026-06-04 15:00 +02:00 | 2026-06-04T13:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2026_monaco_event_-_timetable_v3_-_monaco_2026.pdf) |
+| 2026 | 4 | Monaco Grand Prix | Qualifying | 2026-06-05 15:10 +02:00 | 2026-06-05T13:10:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2026_monaco_event_-_timetable_v3_-_monaco_2026.pdf) |
+| 2026 | 5 | Barcelona-Catalunya Grand Prix | Practice | 2026-06-12 11:05 +02:00 | 2026-06-12T09:05:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2026_barcelona_event_-_timetable_v4_-_barcelona_2026.pdf) |
+| 2026 | 6 | Austrian Grand Prix | Practice | 2026-06-26 11:05 +02:00 | 2026-06-26T09:05:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2026_spielberg_event_-_timetable_v4_-_spielberg_2026.pdf) |
+| 2026 | 7 | British Grand Prix | Practice | 2026-07-03 10:00 +01:00 | 2026-07-03T09:00:00Z | [fia_timetable_pdf](https://www.fia.com/system/files/decision-document/2026_silverstone_event_-_timetable_v5_-_silverstone_2026.pdf) |
+| 2026 | 8 | Belgian Grand Prix | Practice | 2026-07-17 11:05 +02:00 | 2026-07-17T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_spa_francorchamps_event_-_visa_-_f3_spa_francorchamps_2026.pdf) |
+| 2026 | 9 | Hungarian Grand Prix | Practice | 2026-07-24 11:05 +02:00 | 2026-07-24T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_budapest_event_-_visa_-_f3_budapest_2026.pdf) |
+| 2026 | 10 | Italian Grand Prix | Practice | 2026-09-04 10:00 +02:00 | 2026-09-04T08:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/documents/doc_1_-_2026_monza_event_-_f3_visa_-_monza_2026.pdf) |
+| 2026 | 11 | Spanish Grand Prix | Practice | 2026-09-11 11:05 +02:00 | 2026-09-11T09:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_madrid_event_-_visa_-_f3_madrid_2026.pdf) |
+| 2026 | 12 | Azerbaijan Grand Prix | Practice | 2026-09-24 10:00 +04:00 | 2026-09-24T06:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_baku_event_-_f2_visa_-_baku_2026_-_v2.pdf) |
+| 2026 | 13 | Qatar Grand Prix | Practice | 2026-11-27 14:00 +03:00 | 2026-11-27T11:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_lusail_event_-_visa_-_f2_lusail_2026.pdf) |
+| 2026 | 14 | Abu Dhabi Grand Prix | Practice | 2026-12-04 11:05 +04:00 | 2026-12-04T07:05:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_visa_-_yas_marina_2026.pdf) |
+| 2026 | 14 | Abu Dhabi Grand Prix | Qualifying | 2026-12-04 15:00 +04:00 | 2026-12-04T11:00:00Z | [fia_visa_pdf_with_timetable](https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_visa_-_yas_marina_2026.pdf) |
